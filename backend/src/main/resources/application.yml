@@ -1,0 +1,51 @@
+# 기본(개발) 설정. 개발 컨테이너의 로컬 DB(pg_local)에 붙는다.
+# 배포에서는 SPRING_DATASOURCE_URL / USERNAME / PASSWORD 환경변수로 덮어쓴다 (application-prod.yml).
+server:
+  port: 8080
+  servlet:
+    session:
+      timeout: 12h           # 관리자 세션 12시간
+      cookie:
+        http-only: true
+        same-site: lax
+
+spring:
+  application:
+    name: webapp
+  datasource:
+    url: jdbc:postgresql://localhost:5432/sake_select
+    username: sake_select
+    password: sake_select
+  jooq:
+    sql-dialect: postgres
+  flyway:
+    locations: classpath:db/migration
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 80MB
+  mail:
+    host: ${MAIL_HOST:}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+
+app:
+  public-base-url: ${PUBLIC_BASE_URL:http://localhost:5173}   # 재설정 메일 · QR 주소의 앞부분
+  upload-dir: ${UPLOAD_DIR:./data/uploads}                    # 상품 사진 저장 폴더
+  seed:
+    enabled: true            # 개발용 가상 상품 30종 · 판매 기록. prod 에서는 꺼짐
+  bootstrap:                 # 최초 관리자 계정 (환경변수 ADMIN_EMAIL / ADMIN_PASSWORD, 개발 기본값)
+    admin-email: ${ADMIN_EMAIL:admin@example.com}
+    admin-password: ${ADMIN_PASSWORD:admin1234}
+  security:
+    admin-max-failures: 5    # 관리자 로그인 5회 실패 → 10분 잠금
+    admin-lock-minutes: 10
+    reset-token-minutes: 30  # 비밀번호 재설정 링크 유효 시간
+    pin-max-failures: 5      # 직원 PIN 5회 실패 → 1분 잠금
+    pin-lock-seconds: 60
+  history:
+    keep-days: 90            # 변경 이력 보관 기간

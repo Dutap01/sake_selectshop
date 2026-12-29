@@ -1,0 +1,28 @@
+# 배포(prod) 프로파일 설정
+logging:
+  level:
+    root: INFO
+
+server:
+  # Nginx Proxy Manager 뒤에서 실행 — X-Forwarded-Proto/Host 를 믿어 https 주소로 인식
+  forward-headers-strategy: native
+  servlet:
+    session:
+      cookie:
+        secure: ${SESSION_COOKIE_SECURE:false}   # HTTPS 연결 후 true
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://db:5432/sake_select}
+    username: ${SPRING_DATASOURCE_USERNAME:sake_select}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+
+app:
+  public-base-url: ${PUBLIC_BASE_URL:http://localhost:8080}
+  upload-dir: ${UPLOAD_DIR:/app/data/uploads}
+  seed:
+    enabled: ${SEED_ENABLED:false}   # 확인용으로 가상 상품 30종을 넣으려면 true (상품이 하나도 없을 때만 들어감)
+  bootstrap:
+    admin-email: ${ADMIN_EMAIL:}
+    admin-password: ${ADMIN_PASSWORD:}
+    admin-password-hash-b64: ${ADMIN_PASSWORD_HASH_B64:}   # 테스트 서버: 관리자 비밀번호를 한 번 바꿀 때 (해시만, 평문 없음)

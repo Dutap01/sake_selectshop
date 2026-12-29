@@ -1,0 +1,26 @@
+/* QR 라벨 인쇄 (A-011): A4 세로, 3열 × 4행. 화면에서는 .print-only 를 숨기고, 인쇄 때는 라벨만 남긴다 */
+@media screen {
+  .print-only { display: none !important; }
+}
+
+@media print {
+  @page { size: A4 portrait; margin: 10mm; }
+  body { background: #fff !important; }
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area { position: absolute; inset: 0; }
+  .print-only { display: block !important; }
+  .label-sheet {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 66mm;
+    gap: 4mm;
+    page-break-after: always;
+    break-after: page;
+  }
+  .label-sheet:last-child { page-break-after: auto; break-after: auto; }
+  .label-card {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

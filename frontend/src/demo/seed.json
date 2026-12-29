@@ -1,0 +1,7230 @@
+{
+ "exportedAt": "2026-12-29T09:30:51.681Z",
+ "region": [
+  {
+   "id": 1,
+   "name": "아오모리",
+   "province": "도호쿠",
+   "sort_order": 10,
+   "active": true
+  },
+  {
+   "id": 2,
+   "name": "아키타",
+   "province": "도호쿠",
+   "sort_order": 11,
+   "active": true
+  },
+  {
+   "id": 3,
+   "name": "이와테",
+   "province": "도호쿠",
+   "sort_order": 12,
+   "active": true
+  },
+  {
+   "id": 4,
+   "name": "야마가타",
+   "province": "도호쿠",
+   "sort_order": 13,
+   "active": true
+  },
+  {
+   "id": 5,
+   "name": "미야기",
+   "province": "도호쿠",
+   "sort_order": 14,
+   "active": true
+  },
+  {
+   "id": 6,
+   "name": "후쿠시마",
+   "province": "도호쿠",
+   "sort_order": 15,
+   "active": true
+  },
+  {
+   "id": 7,
+   "name": "도치기",
+   "province": "간토",
+   "sort_order": 20,
+   "active": true
+  },
+  {
+   "id": 8,
+   "name": "군마",
+   "province": "간토",
+   "sort_order": 21,
+   "active": true
+  },
+  {
+   "id": 9,
+   "name": "지바",
+   "province": "간토",
+   "sort_order": 22,
+   "active": true
+  },
+  {
+   "id": 10,
+   "name": "니가타",
+   "province": "주부·호쿠리쿠",
+   "sort_order": 30,
+   "active": true
+  },
+  {
+   "id": 11,
+   "name": "나가노",
+   "province": "주부·호쿠리쿠",
+   "sort_order": 31,
+   "active": true
+  },
+  {
+   "id": 12,
+   "name": "이시카와",
+   "province": "주부·호쿠리쿠",
+   "sort_order": 32,
+   "active": true
+  },
+  {
+   "id": 13,
+   "name": "도야마",
+   "province": "주부·호쿠리쿠",
+   "sort_order": 33,
+   "active": true
+  },
+  {
+   "id": 14,
+   "name": "기후",
+   "province": "주부·호쿠리쿠",
+   "sort_order": 34,
+   "active": true
+  },
+  {
+   "id": 15,
+   "name": "시즈오카",
+   "province": "주부·호쿠리쿠",
+   "sort_order": 35,
+   "active": true
+  },
+  {
+   "id": 16,
+   "name": "아이치",
+   "province": "주부·호쿠리쿠",
+   "sort_order": 36,
+   "active": true
+  },
+  {
+   "id": 17,
+   "name": "미에",
+   "province": "간사이",
+   "sort_order": 40,
+   "active": true
+  },
+  {
+   "id": 18,
+   "name": "교토",
+   "province": "간사이",
+   "sort_order": 41,
+   "active": true
+  },
+  {
+   "id": 19,
+   "name": "효고",
+   "province": "간사이",
+   "sort_order": 42,
+   "active": true
+  },
+  {
+   "id": 20,
+   "name": "나라",
+   "province": "간사이",
+   "sort_order": 43,
+   "active": true
+  },
+  {
+   "id": 21,
+   "name": "시가",
+   "province": "간사이",
+   "sort_order": 44,
+   "active": true
+  },
+  {
+   "id": 22,
+   "name": "히로시마",
+   "province": "주고쿠·시코쿠",
+   "sort_order": 50,
+   "active": true
+  },
+  {
+   "id": 23,
+   "name": "야마구치",
+   "province": "주고쿠·시코쿠",
+   "sort_order": 51,
+   "active": true
+  },
+  {
+   "id": 24,
+   "name": "오카야마",
+   "province": "주고쿠·시코쿠",
+   "sort_order": 52,
+   "active": true
+  },
+  {
+   "id": 25,
+   "name": "고치",
+   "province": "주고쿠·시코쿠",
+   "sort_order": 53,
+   "active": true
+  },
+  {
+   "id": 26,
+   "name": "후쿠오카",
+   "province": "규슈",
+   "sort_order": 60,
+   "active": true
+  },
+  {
+   "id": 27,
+   "name": "사가",
+   "province": "규슈",
+   "sort_order": 61,
+   "active": true
+  },
+  {
+   "id": 28,
+   "name": "구마모토",
+   "province": "규슈",
+   "sort_order": 62,
+   "active": true
+  }
+ ],
+ "brewery": [
+  {
+   "id": 1,
+   "name": "하쿠운도 주조",
+   "name_ja": "白雲堂酒造",
+   "region_id": 10,
+   "sort_order": 0,
+   "active": true
+  },
+  {
+   "id": 2,
+   "name": "미나세가와 양조",
+   "name_ja": "水瀬川醸造",
+   "region_id": 4,
+   "sort_order": 10,
+   "active": true
+  },
+  {
+   "id": 3,
+   "name": "쓰키카게 주조",
+   "name_ja": "月影酒造",
+   "region_id": 2,
+   "sort_order": 20,
+   "active": true
+  },
+  {
+   "id": 4,
+   "name": "아오이노 주조",
+   "name_ja": "葵野酒造",
+   "region_id": 19,
+   "sort_order": 30,
+   "active": true
+  },
+  {
+   "id": 5,
+   "name": "가스미다니 양조",
+   "name_ja": "霞谷醸造",
+   "region_id": 18,
+   "sort_order": 40,
+   "active": true
+  },
+  {
+   "id": 6,
+   "name": "호시나기 주조",
+   "name_ja": "星凪酒造",
+   "region_id": 22,
+   "sort_order": 50,
+   "active": true
+  },
+  {
+   "id": 7,
+   "name": "유키노베 주조",
+   "name_ja": "雪野辺酒造",
+   "region_id": 11,
+   "sort_order": 60,
+   "active": true
+  },
+  {
+   "id": 8,
+   "name": "시오사이 주조",
+   "name_ja": "潮騒酒造",
+   "region_id": 5,
+   "sort_order": 70,
+   "active": true
+  },
+  {
+   "id": 9,
+   "name": "고노하야마 주조",
+   "name_ja": "木葉山酒造",
+   "region_id": 6,
+   "sort_order": 80,
+   "active": true
+  },
+  {
+   "id": 10,
+   "name": "아카네즈 양조",
+   "name_ja": "茜津醸造",
+   "region_id": 23,
+   "sort_order": 90,
+   "active": true
+  },
+  {
+   "id": 11,
+   "name": "하나카제 주조",
+   "name_ja": "花風酒造",
+   "region_id": 27,
+   "sort_order": 100,
+   "active": true
+  },
+  {
+   "id": 12,
+   "name": "미쓰보시야 주조",
+   "name_ja": "三星屋酒造",
+   "region_id": 12,
+   "sort_order": 110,
+   "active": true
+  }
+ ],
+ "sake_type": [
+  {
+   "id": 1,
+   "name": "준마이 다이긴조",
+   "sort_order": 10,
+   "active": true
+  },
+  {
+   "id": 2,
+   "name": "다이긴조",
+   "sort_order": 20,
+   "active": true
+  },
+  {
+   "id": 3,
+   "name": "준마이 긴조",
+   "sort_order": 30,
+   "active": true
+  },
+  {
+   "id": 4,
+   "name": "긴조",
+   "sort_order": 40,
+   "active": true
+  },
+  {
+   "id": 5,
+   "name": "특별 준마이",
+   "sort_order": 50,
+   "active": true
+  },
+  {
+   "id": 6,
+   "name": "준마이",
+   "sort_order": 60,
+   "active": true
+  },
+  {
+   "id": 7,
+   "name": "혼조조",
+   "sort_order": 70,
+   "active": true
+  },
+  {
+   "id": 8,
+   "name": "스파클링",
+   "sort_order": 80,
+   "active": true
+  },
+  {
+   "id": 9,
+   "name": "니고리",
+   "sort_order": 90,
+   "active": true
+  }
+ ],
+ "importer": [
+  {
+   "id": 1,
+   "name": "한결 트레이딩",
+   "sort_order": 0,
+   "active": true
+  },
+  {
+   "id": 2,
+   "name": "오션브릿지",
+   "sort_order": 0,
+   "active": true
+  },
+  {
+   "id": 3,
+   "name": "사케하우스 코리아",
+   "sort_order": 0,
+   "active": true
+  }
+ ],
+ "rice": [
+  {
+   "id": 1,
+   "name": "야마다니시키",
+   "sort_order": 10,
+   "active": true
+  },
+  {
+   "id": 2,
+   "name": "오마치",
+   "sort_order": 20,
+   "active": true
+  },
+  {
+   "id": 3,
+   "name": "고햐쿠만고쿠",
+   "sort_order": 30,
+   "active": true
+  },
+  {
+   "id": 4,
+   "name": "미야마니시키",
+   "sort_order": 40,
+   "active": true
+  },
+  {
+   "id": 5,
+   "name": "아이야마",
+   "sort_order": 50,
+   "active": true
+  },
+  {
+   "id": 6,
+   "name": "하나후부키",
+   "sort_order": 60,
+   "active": true
+  },
+  {
+   "id": 7,
+   "name": "기타 쌀",
+   "sort_order": 90,
+   "active": true
+  }
+ ],
+ "tag": [
+  {
+   "id": 1,
+   "name": "무여과 생주",
+   "grp": "STYLE",
+   "visible": true,
+   "sort_order": 10,
+   "active": true
+  },
+  {
+   "id": 2,
+   "name": "숙성",
+   "grp": "STYLE",
+   "visible": true,
+   "sort_order": 11,
+   "active": true
+  },
+  {
+   "id": 3,
+   "name": "발포",
+   "grp": "STYLE",
+   "visible": true,
+   "sort_order": 12,
+   "active": true
+  },
+  {
+   "id": 4,
+   "name": "흰살생선",
+   "grp": "PAIRING",
+   "visible": true,
+   "sort_order": 20,
+   "active": true
+  },
+  {
+   "id": 5,
+   "name": "초밥",
+   "grp": "PAIRING",
+   "visible": true,
+   "sort_order": 21,
+   "active": true
+  },
+  {
+   "id": 6,
+   "name": "참치",
+   "grp": "PAIRING",
+   "visible": true,
+   "sort_order": 22,
+   "active": true
+  },
+  {
+   "id": 7,
+   "name": "구이",
+   "grp": "PAIRING",
+   "visible": true,
+   "sort_order": 23,
+   "active": true
+  },
+  {
+   "id": 8,
+   "name": "튀김",
+   "grp": "PAIRING",
+   "visible": true,
+   "sort_order": 24,
+   "active": true
+  },
+  {
+   "id": 9,
+   "name": "디저트",
+   "grp": "PAIRING",
+   "visible": true,
+   "sort_order": 25,
+   "active": true
+  },
+  {
+   "id": 10,
+   "name": "입문",
+   "grp": "TARGET",
+   "visible": true,
+   "sort_order": 30,
+   "active": true
+  },
+  {
+   "id": 11,
+   "name": "애호가",
+   "grp": "TARGET",
+   "visible": true,
+   "sort_order": 31,
+   "active": true
+  },
+  {
+   "id": 12,
+   "name": "와인 애호가",
+   "grp": "TARGET",
+   "visible": true,
+   "sort_order": 32,
+   "active": true
+  },
+  {
+   "id": 13,
+   "name": "선물",
+   "grp": "TARGET",
+   "visible": true,
+   "sort_order": 33,
+   "active": true
+  },
+  {
+   "id": 14,
+   "name": "계절 한정",
+   "grp": "SEASON",
+   "visible": true,
+   "sort_order": 40,
+   "active": true
+  },
+  {
+   "id": 15,
+   "name": "한정",
+   "grp": "SEASON",
+   "visible": true,
+   "sort_order": 41,
+   "active": true
+  }
+ ],
+ "sake": [
+  {
+   "id": 1,
+   "slug": "하쿠운-준마이-다이긴조",
+   "name": "하쿠운 준마이 다이긴조",
+   "name_ja": "白雲 純米大吟醸",
+   "brewery_id": 1,
+   "region_id": 10,
+   "type_id": 1,
+   "importer_id": 1,
+   "rice_id": 1,
+   "polishing_ratio": 40,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 2,
+   "acidity": 1.3,
+   "tagline": "멜론 향이 피어나는 맑은 대표 다이긴조",
+   "description": "니가타의 하쿠운도 주조가 빚은 하쿠운 준마이 다이긴조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 109000,
+   "retail_price": 68000,
+   "stock": 8,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": true,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 2,
+   "slug": "하쿠운-혼조조-카라구치",
+   "name": "하쿠운 혼조조 카라구치",
+   "name_ja": "白雲 本醸造 辛口",
+   "brewery_id": 1,
+   "region_id": 10,
+   "type_id": 7,
+   "importer_id": 2,
+   "rice_id": 3,
+   "polishing_ratio": 65,
+   "abv": 15.5,
+   "volume_ml": 720,
+   "smv": 7,
+   "acidity": 1.2,
+   "tagline": "매일 곁에 두는 깔끔한 드라이",
+   "description": "니가타의 하쿠운도 주조가 빚은 하쿠운 혼조조 카라구치입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "향은 차분하고 맛은 드라이합니다. 가벼운 산미와 함께 군더더기 없이 깔끔하게 끝나 음식 맛을 해치지 않습니다.",
+   "tasting_keywords": [
+    "드라이",
+    "깔끔함",
+    "청량감"
+   ],
+   "food_pairing": [
+    "초밥",
+    "덴푸라",
+    "조개구이"
+   ],
+   "serve_temps": [
+    "차갑게",
+    "상온"
+   ],
+   "dine_price": 38000,
+   "retail_price": 24000,
+   "stock": 14,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 3,
+   "slug": "미나세-준마이-긴조",
+   "name": "미나세 준마이 긴조",
+   "name_ja": "水瀬 純米吟醸",
+   "brewery_id": 2,
+   "region_id": 4,
+   "type_id": 3,
+   "importer_id": 3,
+   "rice_id": 4,
+   "polishing_ratio": 55,
+   "abv": 15,
+   "volume_ml": 720,
+   "smv": 3,
+   "acidity": 1.4,
+   "tagline": "산뜻한 과일향과 맑은 끝맛",
+   "description": "야마가타의 미나세가와 양조가 빚은 미나세 준마이 긴조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 61000,
+   "retail_price": 38000,
+   "stock": 6,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 4,
+   "slug": "미나세-나마자케-하루",
+   "name": "미나세 나마자케 하루",
+   "name_ja": "水瀬 生酒 春",
+   "brewery_id": 2,
+   "region_id": 4,
+   "type_id": 3,
+   "importer_id": 1,
+   "rice_id": 2,
+   "polishing_ratio": 55,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 1,
+   "acidity": 1.6,
+   "tagline": "봄에만 만나는 생동감 있는 생주",
+   "description": "야마가타의 미나세가와 양조가 빚은 미나세 나마자케 하루입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 67000,
+   "retail_price": 42000,
+   "stock": 0,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 5,
+   "slug": "쓰키카게-야마하이-준마이",
+   "name": "쓰키카게 야마하이 준마이",
+   "name_ja": "月影 山廃純米",
+   "brewery_id": 3,
+   "region_id": 2,
+   "type_id": 6,
+   "importer_id": 2,
+   "rice_id": 4,
+   "polishing_ratio": 65,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 2,
+   "acidity": 2,
+   "tagline": "산미와 감칠맛이 겹겹이 쌓인 야마하이",
+   "description": "아키타의 쓰키카게 주조가 빚은 쓰키카게 야마하이 준마이입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "구운 쌀과 견과류를 떠올리게 하는 고소한 향, 입안을 채우는 감칠맛과 묵직한 바디가 특징입니다. 데우면 풍미가 더 살아납니다.",
+   "tasting_keywords": [
+    "감칠맛",
+    "고소함",
+    "묵직함"
+   ],
+   "food_pairing": [
+    "생선구이",
+    "참치 뱃살",
+    "장어"
+   ],
+   "serve_temps": [
+    "상온",
+    "따뜻하게"
+   ],
+   "dine_price": 53000,
+   "retail_price": 33000,
+   "stock": 9,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 6,
+   "slug": "쓰키카게-다이긴조-시즈쿠",
+   "name": "쓰키카게 다이긴조 시즈쿠",
+   "name_ja": "月影 大吟醸 雫",
+   "brewery_id": 3,
+   "region_id": 2,
+   "type_id": 2,
+   "importer_id": 3,
+   "rice_id": 1,
+   "polishing_ratio": 35,
+   "abv": 16.5,
+   "volume_ml": 720,
+   "smv": 4,
+   "acidity": 1.1,
+   "tagline": "한 방울씩 받아낸 귀한 시즈쿠",
+   "description": "아키타의 쓰키카게 주조가 빚은 쓰키카게 다이긴조 시즈쿠입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 200000,
+   "retail_price": 125000,
+   "stock": 2,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": true,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 7,
+   "slug": "아오이노-특별-준마이",
+   "name": "아오이노 특별 준마이",
+   "name_ja": "葵野 特別純米",
+   "brewery_id": 4,
+   "region_id": 19,
+   "type_id": 5,
+   "importer_id": 1,
+   "rice_id": 1,
+   "polishing_ratio": 60,
+   "abv": 15.5,
+   "volume_ml": 720,
+   "smv": 3,
+   "acidity": 1.5,
+   "tagline": "어떤 요리에도 어울리는 균형감",
+   "description": "효고의 아오이노 주조가 빚은 아오이노 특별 준마이입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 46000,
+   "retail_price": 29000,
+   "stock": 11,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 8,
+   "slug": "아오이노-준마이-다이긴조-고쿠",
+   "name": "아오이노 준마이 다이긴조 고쿠",
+   "name_ja": "葵野 純米大吟醸 極",
+   "brewery_id": 4,
+   "region_id": 19,
+   "type_id": 1,
+   "importer_id": 2,
+   "rice_id": 1,
+   "polishing_ratio": 40,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 1,
+   "acidity": 1.3,
+   "tagline": "비단처럼 매끄러운 최상급 한 병",
+   "description": "효고의 아오이노 주조가 빚은 아오이노 준마이 다이긴조 고쿠입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 142000,
+   "retail_price": 89000,
+   "stock": 4,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 9,
+   "slug": "가스미-니고리",
+   "name": "가스미 니고리",
+   "name_ja": "霞 にごり",
+   "brewery_id": 5,
+   "region_id": 18,
+   "type_id": 9,
+   "importer_id": 3,
+   "rice_id": 3,
+   "polishing_ratio": 70,
+   "abv": 14,
+   "volume_ml": 720,
+   "smv": -8,
+   "acidity": 1.6,
+   "tagline": "쌀의 단맛이 부드러운 하얀 니고리",
+   "description": "교토의 가스미다니 양조가 빚은 가스미 니고리입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "부드러운 쌀의 단맛이 먼저 느껴지고 둥근 질감이 이어집니다. 산미가 단맛을 받쳐 주어 무겁지 않게 마무리됩니다.",
+   "tasting_keywords": [
+    "쌀의 단맛",
+    "부드러움",
+    "크림"
+   ],
+   "food_pairing": [
+    "과일",
+    "치즈",
+    "디저트"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 43000,
+   "retail_price": 27000,
+   "stock": 7,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 10,
+   "slug": "가스미-준마이-긴조-이와이",
+   "name": "가스미 준마이 긴조 이와이",
+   "name_ja": "霞 純米吟醸 祝",
+   "brewery_id": 5,
+   "region_id": 18,
+   "type_id": 3,
+   "importer_id": 1,
+   "rice_id": 7,
+   "polishing_ratio": 50,
+   "abv": 15,
+   "volume_ml": 720,
+   "smv": 2,
+   "acidity": 1.3,
+   "tagline": "단정하고 우아한 교토의 맛",
+   "description": "교토의 가스미다니 양조가 빚은 가스미 준마이 긴조 이와이입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 74000,
+   "retail_price": 46000,
+   "stock": 5,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 11,
+   "slug": "호시나기-준마이",
+   "name": "호시나기 준마이",
+   "name_ja": "星凪 純米",
+   "brewery_id": 6,
+   "region_id": 22,
+   "type_id": 6,
+   "importer_id": 2,
+   "rice_id": 7,
+   "polishing_ratio": 65,
+   "abv": 15,
+   "volume_ml": 720,
+   "smv": 4,
+   "acidity": 1.4,
+   "tagline": "구이와 함께 편하게 즐기는 식중주",
+   "description": "히로시마의 호시나기 주조가 빚은 호시나기 준마이입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "향은 차분하고 맛은 드라이합니다. 가벼운 산미와 함께 군더더기 없이 깔끔하게 끝나 음식 맛을 해치지 않습니다.",
+   "tasting_keywords": [
+    "드라이",
+    "깔끔함",
+    "청량감"
+   ],
+   "food_pairing": [
+    "초밥",
+    "덴푸라",
+    "조개구이"
+   ],
+   "serve_temps": [
+    "차갑게",
+    "상온"
+   ],
+   "dine_price": 42000,
+   "retail_price": 26000,
+   "stock": 13,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 12,
+   "slug": "호시나기-긴조-나쓰",
+   "name": "호시나기 긴조 나쓰",
+   "name_ja": "星凪 吟醸 夏",
+   "brewery_id": 6,
+   "region_id": 22,
+   "type_id": 4,
+   "importer_id": 3,
+   "rice_id": 3,
+   "polishing_ratio": 55,
+   "abv": 14.5,
+   "volume_ml": 720,
+   "smv": 5,
+   "acidity": 1.3,
+   "tagline": "시원하게 즐기는 가벼운 여름 긴조",
+   "description": "히로시마의 호시나기 주조가 빚은 호시나기 긴조 나쓰입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "향은 차분하고 맛은 드라이합니다. 가벼운 산미와 함께 군더더기 없이 깔끔하게 끝나 음식 맛을 해치지 않습니다.",
+   "tasting_keywords": [
+    "드라이",
+    "깔끔함",
+    "청량감"
+   ],
+   "food_pairing": [
+    "초밥",
+    "덴푸라",
+    "조개구이"
+   ],
+   "serve_temps": [
+    "차갑게",
+    "상온"
+   ],
+   "dine_price": 56000,
+   "retail_price": 35000,
+   "stock": 3,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 13,
+   "slug": "유키노베-준마이-긴조",
+   "name": "유키노베 준마이 긴조",
+   "name_ja": "雪野辺 純米吟醸",
+   "brewery_id": 7,
+   "region_id": 11,
+   "type_id": 3,
+   "importer_id": 1,
+   "rice_id": 4,
+   "polishing_ratio": 55,
+   "abv": 15.5,
+   "volume_ml": 720,
+   "smv": 2,
+   "acidity": 1.5,
+   "tagline": "청사과 같은 산미가 경쾌한 한 잔",
+   "description": "나가노의 유키노베 주조가 빚은 유키노베 준마이 긴조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 62000,
+   "retail_price": 39000,
+   "stock": 10,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 14,
+   "slug": "유키노베-히야오로시",
+   "name": "유키노베 히야오로시",
+   "name_ja": "雪野辺 ひやおろし",
+   "brewery_id": 7,
+   "region_id": 11,
+   "type_id": 6,
+   "importer_id": 2,
+   "rice_id": 4,
+   "polishing_ratio": 60,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 3,
+   "acidity": 1.6,
+   "tagline": "가을에 무르익는 숙성의 감칠맛",
+   "description": "나가노의 유키노베 주조가 빚은 유키노베 히야오로시입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "구운 쌀과 견과류를 떠올리게 하는 고소한 향, 입안을 채우는 감칠맛과 묵직한 바디가 특징입니다. 데우면 풍미가 더 살아납니다.",
+   "tasting_keywords": [
+    "감칠맛",
+    "고소함",
+    "묵직함"
+   ],
+   "food_pairing": [
+    "생선구이",
+    "참치 뱃살",
+    "장어"
+   ],
+   "serve_temps": [
+    "상온",
+    "따뜻하게"
+   ],
+   "dine_price": 59000,
+   "retail_price": 37000,
+   "stock": 0,
+   "status": "RESTOCK_SOON",
+   "restock_date": "2027-01-07",
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 15,
+   "slug": "시오사이-혼조조",
+   "name": "시오사이 혼조조",
+   "name_ja": "潮騒 本醸造",
+   "brewery_id": 8,
+   "region_id": 5,
+   "type_id": 7,
+   "importer_id": 3,
+   "rice_id": 7,
+   "polishing_ratio": 65,
+   "abv": 15,
+   "volume_ml": 720,
+   "smv": 6,
+   "acidity": 1.2,
+   "tagline": "바닷가 양조장의 시원한 드라이",
+   "description": "미야기의 시오사이 주조가 빚은 시오사이 혼조조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "향은 차분하고 맛은 드라이합니다. 가벼운 산미와 함께 군더더기 없이 깔끔하게 끝나 음식 맛을 해치지 않습니다.",
+   "tasting_keywords": [
+    "드라이",
+    "깔끔함",
+    "청량감"
+   ],
+   "food_pairing": [
+    "초밥",
+    "덴푸라",
+    "조개구이"
+   ],
+   "serve_temps": [
+    "차갑게",
+    "상온"
+   ],
+   "dine_price": 35000,
+   "retail_price": 22000,
+   "stock": 18,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 16,
+   "slug": "시오사이-준마이-다이긴조",
+   "name": "시오사이 준마이 다이긴조",
+   "name_ja": "潮騒 純米大吟醸",
+   "brewery_id": 8,
+   "region_id": 5,
+   "type_id": 1,
+   "importer_id": 1,
+   "rice_id": 1,
+   "polishing_ratio": 45,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 3,
+   "acidity": 1.2,
+   "tagline": "투명한 향과 깨끗한 여운",
+   "description": "미야기의 시오사이 주조가 빚은 시오사이 준마이 다이긴조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 115000,
+   "retail_price": 72000,
+   "stock": 3,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 17,
+   "slug": "고노하-준마이",
+   "name": "고노하 준마이",
+   "name_ja": "木葉 純米",
+   "brewery_id": 9,
+   "region_id": 6,
+   "type_id": 6,
+   "importer_id": 2,
+   "rice_id": 7,
+   "polishing_ratio": 60,
+   "abv": 15.5,
+   "volume_ml": 720,
+   "smv": 1,
+   "acidity": 1.5,
+   "tagline": "쌀의 풍미가 살아 있는 묵직한 준마이",
+   "description": "후쿠시마의 고노하야마 주조가 빚은 고노하 준마이입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "구운 쌀과 견과류를 떠올리게 하는 고소한 향, 입안을 채우는 감칠맛과 묵직한 바디가 특징입니다. 데우면 풍미가 더 살아납니다.",
+   "tasting_keywords": [
+    "감칠맛",
+    "고소함",
+    "묵직함"
+   ],
+   "food_pairing": [
+    "생선구이",
+    "참치 뱃살",
+    "장어"
+   ],
+   "serve_temps": [
+    "상온",
+    "따뜻하게"
+   ],
+   "dine_price": 45000,
+   "retail_price": 28000,
+   "stock": 8,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 18,
+   "slug": "고노하-스파클링",
+   "name": "고노하 스파클링",
+   "name_ja": "木葉 スパークリング",
+   "brewery_id": 9,
+   "region_id": 6,
+   "type_id": 8,
+   "importer_id": 3,
+   "rice_id": 7,
+   "polishing_ratio": 70,
+   "abv": 11,
+   "volume_ml": 500,
+   "smv": -20,
+   "acidity": 2.4,
+   "tagline": "톡 터지는 기포, 첫 잔으로 좋은 사케",
+   "description": "후쿠시마의 고노하야마 주조가 빚은 고노하 스파클링입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "부드러운 쌀의 단맛이 먼저 느껴지고 둥근 질감이 이어집니다. 산미가 단맛을 받쳐 주어 무겁지 않게 마무리됩니다.",
+   "tasting_keywords": [
+    "쌀의 단맛",
+    "부드러움",
+    "크림"
+   ],
+   "food_pairing": [
+    "과일",
+    "치즈",
+    "디저트"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 51000,
+   "retail_price": 32000,
+   "stock": 6,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 19,
+   "slug": "아카네즈-준마이-다이긴조-니와리산부",
+   "name": "아카네즈 준마이 다이긴조 니와리산부",
+   "name_ja": "茜津 純米大吟醸 二割三分",
+   "brewery_id": 10,
+   "region_id": 23,
+   "type_id": 1,
+   "importer_id": 1,
+   "rice_id": 1,
+   "polishing_ratio": 23,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 4,
+   "acidity": 1.2,
+   "tagline": "23%까지 깎아 낸 투명한 향",
+   "description": "야마구치의 아카네즈 양조가 빚은 아카네즈 준마이 다이긴조 니와리산부입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 253000,
+   "retail_price": 158000,
+   "stock": 1,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": true,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 20,
+   "slug": "아카네즈-준마이-긴조",
+   "name": "아카네즈 준마이 긴조",
+   "name_ja": "茜津 純米吟醸",
+   "brewery_id": 10,
+   "region_id": 23,
+   "type_id": 3,
+   "importer_id": 2,
+   "rice_id": 1,
+   "polishing_ratio": 50,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 3,
+   "acidity": 1.4,
+   "tagline": "화사한 향을 처음 만나기 좋은 한 병",
+   "description": "야마구치의 아카네즈 양조가 빚은 아카네즈 준마이 긴조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 78000,
+   "retail_price": 49000,
+   "stock": 7,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 21,
+   "slug": "하나카제-준마이-긴조-나마",
+   "name": "하나카제 준마이 긴조 나마",
+   "name_ja": "花風 純米吟醸 生",
+   "brewery_id": 11,
+   "region_id": 27,
+   "type_id": 3,
+   "importer_id": 3,
+   "rice_id": 1,
+   "polishing_ratio": 55,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": -1,
+   "acidity": 1.8,
+   "tagline": "새콤달콤한 과일 같은 생원주",
+   "description": "사가의 하나카제 주조가 빚은 하나카제 준마이 긴조 나마입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 70000,
+   "retail_price": 44000,
+   "stock": 4,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": true,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 22,
+   "slug": "하나카제-특별-혼조조",
+   "name": "하나카제 특별 혼조조",
+   "name_ja": "花風 特別本醸造",
+   "brewery_id": 11,
+   "region_id": 27,
+   "type_id": 7,
+   "importer_id": 1,
+   "rice_id": 7,
+   "polishing_ratio": 60,
+   "abv": 15,
+   "volume_ml": 720,
+   "smv": 4,
+   "acidity": 1.3,
+   "tagline": "튀김과 잘 맞는 산뜻한 혼조조",
+   "description": "사가의 하나카제 주조가 빚은 하나카제 특별 혼조조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "향은 차분하고 맛은 드라이합니다. 가벼운 산미와 함께 군더더기 없이 깔끔하게 끝나 음식 맛을 해치지 않습니다.",
+   "tasting_keywords": [
+    "드라이",
+    "깔끔함",
+    "청량감"
+   ],
+   "food_pairing": [
+    "초밥",
+    "덴푸라",
+    "조개구이"
+   ],
+   "serve_temps": [
+    "차갑게",
+    "상온"
+   ],
+   "dine_price": 37000,
+   "retail_price": 23000,
+   "stock": 0,
+   "status": "SOLD_OUT",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 23,
+   "slug": "미쓰보시-야마하이-준마이",
+   "name": "미쓰보시 야마하이 준마이",
+   "name_ja": "三星 山廃純米",
+   "brewery_id": 12,
+   "region_id": 12,
+   "type_id": 6,
+   "importer_id": 2,
+   "rice_id": 3,
+   "polishing_ratio": 60,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 5,
+   "acidity": 1.9,
+   "tagline": "데워 마셔도 좋은 힘 있는 야마하이",
+   "description": "이시카와의 미쓰보시야 주조가 빚은 미쓰보시 야마하이 준마이입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "구운 쌀과 견과류를 떠올리게 하는 고소한 향, 입안을 채우는 감칠맛과 묵직한 바디가 특징입니다. 데우면 풍미가 더 살아납니다.",
+   "tasting_keywords": [
+    "감칠맛",
+    "고소함",
+    "묵직함"
+   ],
+   "food_pairing": [
+    "생선구이",
+    "참치 뱃살",
+    "장어"
+   ],
+   "serve_temps": [
+    "상온",
+    "따뜻하게"
+   ],
+   "dine_price": 58000,
+   "retail_price": null,
+   "stock": 5,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": true,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 24,
+   "slug": "미쓰보시-다이긴조",
+   "name": "미쓰보시 다이긴조",
+   "name_ja": "三星 大吟醸",
+   "brewery_id": 12,
+   "region_id": 12,
+   "type_id": 2,
+   "importer_id": 3,
+   "rice_id": 1,
+   "polishing_ratio": 40,
+   "abv": 16,
+   "volume_ml": 720,
+   "smv": 5,
+   "acidity": 1.1,
+   "tagline": "예를 갖춘 선물로 좋은 다이긴조",
+   "description": "이시카와의 미쓰보시야 주조가 빚은 미쓰보시 다이긴조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 154000,
+   "retail_price": 96000,
+   "stock": 2,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 25,
+   "slug": "하쿠운-고슈",
+   "name": "하쿠운 고슈",
+   "name_ja": "白雲 古酒",
+   "brewery_id": 1,
+   "region_id": 10,
+   "type_id": 6,
+   "importer_id": 1,
+   "rice_id": 3,
+   "polishing_ratio": 65,
+   "abv": 17,
+   "volume_ml": 500,
+   "smv": 2,
+   "acidity": 2.1,
+   "tagline": "5년의 시간이 만든 호박색 고슈",
+   "description": "니가타의 하쿠운도 주조가 빚은 하쿠운 고슈입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "구운 쌀과 견과류를 떠올리게 하는 고소한 향, 입안을 채우는 감칠맛과 묵직한 바디가 특징입니다. 데우면 풍미가 더 살아납니다.",
+   "tasting_keywords": [
+    "감칠맛",
+    "고소함",
+    "묵직함"
+   ],
+   "food_pairing": [
+    "생선구이",
+    "참치 뱃살",
+    "장어"
+   ],
+   "serve_temps": [
+    "상온",
+    "따뜻하게"
+   ],
+   "dine_price": 99000,
+   "retail_price": 62000,
+   "stock": 2,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 26,
+   "slug": "미나세-혼조조",
+   "name": "미나세 혼조조",
+   "name_ja": "水瀬 本醸造",
+   "brewery_id": 2,
+   "region_id": 4,
+   "type_id": 7,
+   "importer_id": 2,
+   "rice_id": 7,
+   "polishing_ratio": 65,
+   "abv": 15,
+   "volume_ml": 1800,
+   "smv": 5,
+   "acidity": 1.2,
+   "tagline": "넉넉한 한 되 병, 모임에 좋은 사케",
+   "description": "야마가타의 미나세가와 양조가 빚은 미나세 혼조조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "향은 차분하고 맛은 드라이합니다. 가벼운 산미와 함께 군더더기 없이 깔끔하게 끝나 음식 맛을 해치지 않습니다.",
+   "tasting_keywords": [
+    "드라이",
+    "깔끔함",
+    "청량감"
+   ],
+   "food_pairing": [
+    "초밥",
+    "덴푸라",
+    "조개구이"
+   ],
+   "serve_temps": [
+    "차갑게",
+    "상온"
+   ],
+   "dine_price": null,
+   "retail_price": 31000,
+   "stock": 9,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 27,
+   "slug": "가스미-준마이-다이긴조-유키",
+   "name": "가스미 준마이 다이긴조 유키",
+   "name_ja": "霞 純米大吟醸 雪",
+   "brewery_id": 5,
+   "region_id": 18,
+   "type_id": 1,
+   "importer_id": 3,
+   "rice_id": 1,
+   "polishing_ratio": 45,
+   "abv": 15.5,
+   "volume_ml": 720,
+   "smv": 2,
+   "acidity": 1.3,
+   "tagline": "겨울에만 빚는 눈처럼 고운 맛",
+   "description": "교토의 가스미다니 양조가 빚은 가스미 준마이 다이긴조 유키입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 125000,
+   "retail_price": 78000,
+   "stock": 0,
+   "status": "SEASON_END",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 28,
+   "slug": "쓰키카게-준마이-긴조",
+   "name": "쓰키카게 준마이 긴조",
+   "name_ja": "月影 純米吟醸",
+   "brewery_id": 3,
+   "region_id": 2,
+   "type_id": 3,
+   "importer_id": 1,
+   "rice_id": 4,
+   "polishing_ratio": 55,
+   "abv": 15.5,
+   "volume_ml": 720,
+   "smv": 3,
+   "acidity": 1.4,
+   "tagline": null,
+   "description": "아키타의 쓰키카게 주조가 빚은 쓰키카게 준마이 긴조입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": null,
+   "tasting_keywords": [
+    "드라이",
+    "깔끔함",
+    "청량감"
+   ],
+   "food_pairing": [
+    "초밥",
+    "덴푸라",
+    "조개구이"
+   ],
+   "serve_temps": [
+    "차갑게",
+    "상온"
+   ],
+   "dine_price": 58000,
+   "retail_price": 36000,
+   "stock": 6,
+   "status": "HIDDEN",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 29,
+   "slug": "유키노베-시보리타테",
+   "name": "유키노베 시보리타테",
+   "name_ja": "雪野辺 しぼりたて",
+   "brewery_id": 7,
+   "region_id": 11,
+   "type_id": 3,
+   "importer_id": 2,
+   "rice_id": 4,
+   "polishing_ratio": 55,
+   "abv": 17,
+   "volume_ml": 720,
+   "smv": 2,
+   "acidity": 1.7,
+   "tagline": "갓 짜낸 겨울 첫 술의 생기",
+   "description": "나가노의 유키노베 주조가 빚은 유키노베 시보리타테입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "잔을 들면 멜론과 청사과 같은 향이 먼저 퍼지고, 입안에서는 은은한 단맛과 산미가 균형을 이룹니다. 끝맛은 맑고 깔끔하게 사라집니다.",
+   "tasting_keywords": [
+    "멜론",
+    "청사과",
+    "꽃향"
+   ],
+   "food_pairing": [
+    "흰살생선 회",
+    "카르파초",
+    "니기리"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 66000,
+   "retail_price": 41000,
+   "stock": 5,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": false,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 30,
+   "slug": "시오사이-발포-니고리",
+   "name": "시오사이 발포 니고리",
+   "name_ja": "潮騒 発泡にごり",
+   "brewery_id": 8,
+   "region_id": 5,
+   "type_id": 8,
+   "importer_id": 3,
+   "rice_id": 7,
+   "polishing_ratio": 65,
+   "abv": 12,
+   "volume_ml": 500,
+   "smv": -15,
+   "acidity": 2.2,
+   "tagline": "크리미한 기포의 겨울 한정 니고리",
+   "description": "미야기의 시오사이 주조가 빚은 시오사이 발포 니고리입니다. 지역의 맑은 물과 쌀로 작은 탱크에서 천천히 발효시켜, 양조장이 지켜 온 맛을 한 병에 담았습니다. (가상의 예시 상품입니다)",
+   "tasting_note": "부드러운 쌀의 단맛이 먼저 느껴지고 둥근 질감이 이어집니다. 산미가 단맛을 받쳐 주어 무겁지 않게 마무리됩니다.",
+   "tasting_keywords": [
+    "쌀의 단맛",
+    "부드러움",
+    "크림"
+   ],
+   "food_pairing": [
+    "과일",
+    "치즈",
+    "디저트"
+   ],
+   "serve_temps": [
+    "차갑게"
+   ],
+   "dine_price": 54000,
+   "retail_price": 34000,
+   "stock": 4,
+   "status": "ON_SALE",
+   "restock_date": null,
+   "gift_box": true,
+   "staff_pick": false,
+   "created_at": "2026-12-29T09:30:43.540Z",
+   "updated_at": "2026-12-29T09:30:43.540Z"
+  }
+ ],
+ "sake_taste": [
+  {
+   "sake_id": 1,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3,
+   "umami": 2,
+   "body": 2,
+   "aroma": 5
+  },
+  {
+   "sake_id": 2,
+   "sweet": 1.5,
+   "dry": 5,
+   "acid": 2.5,
+   "umami": 2,
+   "body": 2,
+   "aroma": 1.5
+  },
+  {
+   "sake_id": 3,
+   "sweet": 2.5,
+   "dry": 3.5,
+   "acid": 3,
+   "umami": 2.5,
+   "body": 2.5,
+   "aroma": 4
+  },
+  {
+   "sake_id": 4,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3.5,
+   "umami": 2.5,
+   "body": 2.5,
+   "aroma": 4.5
+  },
+  {
+   "sake_id": 5,
+   "sweet": 2,
+   "dry": 3,
+   "acid": 3.5,
+   "umami": 4.5,
+   "body": 4.5,
+   "aroma": 2
+  },
+  {
+   "sake_id": 6,
+   "sweet": 2.5,
+   "dry": 3.5,
+   "acid": 2.5,
+   "umami": 2,
+   "body": 2,
+   "aroma": 5
+  },
+  {
+   "sake_id": 7,
+   "sweet": 2.5,
+   "dry": 3.5,
+   "acid": 3,
+   "umami": 3.5,
+   "body": 3.5,
+   "aroma": 2.5
+  },
+  {
+   "sake_id": 8,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3,
+   "umami": 2.5,
+   "body": 2.5,
+   "aroma": 4.5
+  },
+  {
+   "sake_id": 9,
+   "sweet": 4.5,
+   "dry": 1.5,
+   "acid": 2.5,
+   "umami": 3,
+   "body": 4,
+   "aroma": 2.5
+  },
+  {
+   "sake_id": 10,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 2.5,
+   "umami": 2.5,
+   "body": 2.5,
+   "aroma": 4
+  },
+  {
+   "sake_id": 11,
+   "sweet": 2,
+   "dry": 4,
+   "acid": 2.5,
+   "umami": 3.5,
+   "body": 3,
+   "aroma": 2
+  },
+  {
+   "sake_id": 12,
+   "sweet": 2,
+   "dry": 4.5,
+   "acid": 3,
+   "umami": 2,
+   "body": 1.5,
+   "aroma": 3
+  },
+  {
+   "sake_id": 13,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3.5,
+   "umami": 2.5,
+   "body": 2.5,
+   "aroma": 4
+  },
+  {
+   "sake_id": 14,
+   "sweet": 2.5,
+   "dry": 3,
+   "acid": 3,
+   "umami": 4.5,
+   "body": 4,
+   "aroma": 2
+  },
+  {
+   "sake_id": 15,
+   "sweet": 1.5,
+   "dry": 4.5,
+   "acid": 2.5,
+   "umami": 2.5,
+   "body": 2,
+   "aroma": 1.5
+  },
+  {
+   "sake_id": 16,
+   "sweet": 2.5,
+   "dry": 3.5,
+   "acid": 2.5,
+   "umami": 2,
+   "body": 2,
+   "aroma": 4.5
+  },
+  {
+   "sake_id": 17,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3,
+   "umami": 4,
+   "body": 4,
+   "aroma": 2.5
+  },
+  {
+   "sake_id": 18,
+   "sweet": 4.5,
+   "dry": 1.5,
+   "acid": 4,
+   "umami": 2,
+   "body": 1.5,
+   "aroma": 4
+  },
+  {
+   "sake_id": 19,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 2.5,
+   "umami": 2,
+   "body": 2,
+   "aroma": 5
+  },
+  {
+   "sake_id": 20,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3,
+   "umami": 2.5,
+   "body": 2.5,
+   "aroma": 4.5
+  },
+  {
+   "sake_id": 21,
+   "sweet": 3.5,
+   "dry": 2.5,
+   "acid": 3.5,
+   "umami": 3,
+   "body": 3,
+   "aroma": 4.5
+  },
+  {
+   "sake_id": 22,
+   "sweet": 2,
+   "dry": 4,
+   "acid": 2.5,
+   "umami": 3,
+   "body": 2.5,
+   "aroma": 2
+  },
+  {
+   "sake_id": 23,
+   "sweet": 2,
+   "dry": 3.5,
+   "acid": 4,
+   "umami": 4.5,
+   "body": 4.5,
+   "aroma": 2
+  },
+  {
+   "sake_id": 24,
+   "sweet": 2.5,
+   "dry": 4,
+   "acid": 2.5,
+   "umami": 2,
+   "body": 2,
+   "aroma": 4.5
+  },
+  {
+   "sake_id": 25,
+   "sweet": 3.5,
+   "dry": 2.5,
+   "acid": 3.5,
+   "umami": 4.5,
+   "body": 5,
+   "aroma": 3
+  },
+  {
+   "sake_id": 26,
+   "sweet": 2,
+   "dry": 4,
+   "acid": 2.5,
+   "umami": 2.5,
+   "body": 2,
+   "aroma": 1.5
+  },
+  {
+   "sake_id": 27,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3,
+   "umami": 2,
+   "body": 2,
+   "aroma": 5
+  },
+  {
+   "sake_id": 29,
+   "sweet": 3,
+   "dry": 3,
+   "acid": 3.5,
+   "umami": 3,
+   "body": 3,
+   "aroma": 4
+  },
+  {
+   "sake_id": 30,
+   "sweet": 4,
+   "dry": 2,
+   "acid": 3.5,
+   "umami": 2.5,
+   "body": 3,
+   "aroma": 3.5
+  }
+ ],
+ "sake_photo": [
+  {
+   "id": 1,
+   "sake_id": 1,
+   "file_name": "1-42b9ebbe-48a.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 2,
+   "sake_id": 2,
+   "file_name": "2-62048578-b47.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 3,
+   "sake_id": 3,
+   "file_name": "3-f0f17a2f-fcf.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 4,
+   "sake_id": 4,
+   "file_name": "4-02f5660b-b3c.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 5,
+   "sake_id": 5,
+   "file_name": "5-8cd83438-458.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 6,
+   "sake_id": 6,
+   "file_name": "6-9d0b293b-548.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 7,
+   "sake_id": 7,
+   "file_name": "7-7077cf2d-dd8.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 8,
+   "sake_id": 8,
+   "file_name": "8-16b35536-787.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 9,
+   "sake_id": 9,
+   "file_name": "9-797517a5-f9a.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 10,
+   "sake_id": 10,
+   "file_name": "10-f6ab6f3f-0bb.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 11,
+   "sake_id": 11,
+   "file_name": "11-85cc2bd5-6d6.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 12,
+   "sake_id": 12,
+   "file_name": "12-2ad34364-a07.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 13,
+   "sake_id": 13,
+   "file_name": "13-3efde315-64c.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 14,
+   "sake_id": 14,
+   "file_name": "14-9d887b5a-7d6.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 15,
+   "sake_id": 15,
+   "file_name": "15-50001605-b30.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 16,
+   "sake_id": 16,
+   "file_name": "16-41b05107-5dc.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 17,
+   "sake_id": 17,
+   "file_name": "17-e0758924-fa0.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 18,
+   "sake_id": 18,
+   "file_name": "18-ade7095b-b42.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 19,
+   "sake_id": 19,
+   "file_name": "19-191a2156-b5e.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 20,
+   "sake_id": 20,
+   "file_name": "20-7ca374d1-dbe.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 21,
+   "sake_id": 21,
+   "file_name": "21-0cab7eb2-5fb.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 22,
+   "sake_id": 22,
+   "file_name": "22-305912e0-401.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 23,
+   "sake_id": 23,
+   "file_name": "23-3c825437-c91.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 24,
+   "sake_id": 24,
+   "file_name": "24-39239ef1-bdd.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 25,
+   "sake_id": 25,
+   "file_name": "25-0f9742fa-548.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 26,
+   "sake_id": 26,
+   "file_name": "26-112f2cf3-f54.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 27,
+   "sake_id": 27,
+   "file_name": "27-8bfc6877-ab3.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 28,
+   "sake_id": 28,
+   "file_name": "28-021639c6-47d.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 29,
+   "sake_id": 29,
+   "file_name": "29-41eb0259-bcd.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  },
+  {
+   "id": 30,
+   "sake_id": 30,
+   "file_name": "30-25ab29d7-8e1.jpg",
+   "sort_order": 0,
+   "is_main": true,
+   "created_at": "2026-12-29T09:30:43.540Z"
+  }
+ ],
+ "sake_tag": [
+  {
+   "sake_id": 1,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 1,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 1,
+   "tag_id": 5
+  },
+  {
+   "sake_id": 2,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 2,
+   "tag_id": 7
+  },
+  {
+   "sake_id": 2,
+   "tag_id": 8
+  },
+  {
+   "sake_id": 3,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 3,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 4,
+   "tag_id": 1
+  },
+  {
+   "sake_id": 4,
+   "tag_id": 14
+  },
+  {
+   "sake_id": 4,
+   "tag_id": 12
+  },
+  {
+   "sake_id": 5,
+   "tag_id": 2
+  },
+  {
+   "sake_id": 5,
+   "tag_id": 7
+  },
+  {
+   "sake_id": 5,
+   "tag_id": 11
+  },
+  {
+   "sake_id": 6,
+   "tag_id": 15
+  },
+  {
+   "sake_id": 6,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 6,
+   "tag_id": 11
+  },
+  {
+   "sake_id": 7,
+   "tag_id": 5
+  },
+  {
+   "sake_id": 7,
+   "tag_id": 6
+  },
+  {
+   "sake_id": 7,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 8,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 8,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 9,
+   "tag_id": 9
+  },
+  {
+   "sake_id": 9,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 10,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 10,
+   "tag_id": 5
+  },
+  {
+   "sake_id": 10,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 11,
+   "tag_id": 7
+  },
+  {
+   "sake_id": 11,
+   "tag_id": 8
+  },
+  {
+   "sake_id": 11,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 12,
+   "tag_id": 14
+  },
+  {
+   "sake_id": 12,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 13,
+   "tag_id": 12
+  },
+  {
+   "sake_id": 13,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 14,
+   "tag_id": 14
+  },
+  {
+   "sake_id": 14,
+   "tag_id": 2
+  },
+  {
+   "sake_id": 14,
+   "tag_id": 7
+  },
+  {
+   "sake_id": 15,
+   "tag_id": 6
+  },
+  {
+   "sake_id": 15,
+   "tag_id": 7
+  },
+  {
+   "sake_id": 15,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 16,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 16,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 17,
+   "tag_id": 6
+  },
+  {
+   "sake_id": 17,
+   "tag_id": 7
+  },
+  {
+   "sake_id": 18,
+   "tag_id": 3
+  },
+  {
+   "sake_id": 18,
+   "tag_id": 9
+  },
+  {
+   "sake_id": 18,
+   "tag_id": 12
+  },
+  {
+   "sake_id": 18,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 19,
+   "tag_id": 15
+  },
+  {
+   "sake_id": 19,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 19,
+   "tag_id": 11
+  },
+  {
+   "sake_id": 20,
+   "tag_id": 12
+  },
+  {
+   "sake_id": 20,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 20,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 21,
+   "tag_id": 1
+  },
+  {
+   "sake_id": 21,
+   "tag_id": 12
+  },
+  {
+   "sake_id": 21,
+   "tag_id": 15
+  },
+  {
+   "sake_id": 22,
+   "tag_id": 7
+  },
+  {
+   "sake_id": 22,
+   "tag_id": 8
+  },
+  {
+   "sake_id": 23,
+   "tag_id": 2
+  },
+  {
+   "sake_id": 23,
+   "tag_id": 6
+  },
+  {
+   "sake_id": 23,
+   "tag_id": 11
+  },
+  {
+   "sake_id": 24,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 24,
+   "tag_id": 4
+  },
+  {
+   "sake_id": 25,
+   "tag_id": 2
+  },
+  {
+   "sake_id": 25,
+   "tag_id": 15
+  },
+  {
+   "sake_id": 25,
+   "tag_id": 11
+  },
+  {
+   "sake_id": 25,
+   "tag_id": 9
+  },
+  {
+   "sake_id": 26,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 26,
+   "tag_id": 8
+  },
+  {
+   "sake_id": 27,
+   "tag_id": 14
+  },
+  {
+   "sake_id": 27,
+   "tag_id": 13
+  },
+  {
+   "sake_id": 29,
+   "tag_id": 1
+  },
+  {
+   "sake_id": 29,
+   "tag_id": 14
+  },
+  {
+   "sake_id": 30,
+   "tag_id": 3
+  },
+  {
+   "sake_id": 30,
+   "tag_id": 9
+  },
+  {
+   "sake_id": 30,
+   "tag_id": 10
+  },
+  {
+   "sake_id": 30,
+   "tag_id": 14
+  }
+ ],
+ "stock_movement": [
+  {
+   "id": 1,
+   "sake_id": 1,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 109000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-11T08:30:43.593Z"
+  },
+  {
+   "id": 2,
+   "sake_id": 1,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 109000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-21T13:53:43.593Z"
+  },
+  {
+   "id": 3,
+   "sake_id": 1,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 109000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T03:56:43.593Z"
+  },
+  {
+   "id": 4,
+   "sake_id": 1,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 109000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-29T03:29:43.593Z"
+  },
+  {
+   "id": 5,
+   "sake_id": 1,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 109000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-03T12:23:43.593Z"
+  },
+  {
+   "id": 6,
+   "sake_id": 1,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 109000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-01T07:06:43.593Z"
+  },
+  {
+   "id": 7,
+   "sake_id": 1,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 68000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-09T05:17:43.593Z"
+  },
+  {
+   "id": 8,
+   "sake_id": 1,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 68000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-16T13:24:43.593Z"
+  },
+  {
+   "id": 9,
+   "sake_id": 1,
+   "delta": 18,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 10,
+   "sake_id": 2,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 24000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-22T13:54:43.593Z"
+  },
+  {
+   "id": 11,
+   "sake_id": 2,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 38000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-22T03:13:43.593Z"
+  },
+  {
+   "id": 12,
+   "sake_id": 2,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 38000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-13T05:10:43.593Z"
+  },
+  {
+   "id": 13,
+   "sake_id": 2,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 24000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-08T07:37:43.593Z"
+  },
+  {
+   "id": 14,
+   "sake_id": 2,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 24000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-28T07:14:43.593Z"
+  },
+  {
+   "id": 15,
+   "sake_id": 2,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 38000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-14T07:10:43.593Z"
+  },
+  {
+   "id": 16,
+   "sake_id": 2,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 38000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-10T04:53:43.593Z"
+  },
+  {
+   "id": 17,
+   "sake_id": 2,
+   "delta": 22,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 18,
+   "sake_id": 3,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T13:34:43.593Z"
+  },
+  {
+   "id": 19,
+   "sake_id": 3,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T05:09:43.593Z"
+  },
+  {
+   "id": 20,
+   "sake_id": 3,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-10T04:36:43.593Z"
+  },
+  {
+   "id": 21,
+   "sake_id": 3,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-10-31T10:09:43.593Z"
+  },
+  {
+   "id": 22,
+   "sake_id": 3,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T10:40:43.593Z"
+  },
+  {
+   "id": 23,
+   "sake_id": 3,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-06T05:09:43.593Z"
+  },
+  {
+   "id": 24,
+   "sake_id": 3,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 38000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-27T12:04:43.593Z"
+  },
+  {
+   "id": 25,
+   "sake_id": 3,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-08T08:46:43.593Z"
+  },
+  {
+   "id": 26,
+   "sake_id": 3,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 38000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-20T08:48:43.593Z"
+  },
+  {
+   "id": 27,
+   "sake_id": 3,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 61000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-27T11:22:43.593Z"
+  },
+  {
+   "id": 28,
+   "sake_id": 3,
+   "delta": 19,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 29,
+   "sake_id": 4,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 67000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-07T13:58:43.593Z"
+  },
+  {
+   "id": 30,
+   "sake_id": 4,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 42000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-21T11:02:43.593Z"
+  },
+  {
+   "id": 31,
+   "sake_id": 4,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 67000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-06T10:01:43.593Z"
+  },
+  {
+   "id": 32,
+   "sake_id": 4,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 42000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-06T03:53:43.593Z"
+  },
+  {
+   "id": 33,
+   "sake_id": 4,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 67000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-19T04:41:43.593Z"
+  },
+  {
+   "id": 34,
+   "sake_id": 4,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 67000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-10T08:11:43.593Z"
+  },
+  {
+   "id": 35,
+   "sake_id": 4,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 67000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-25T12:20:43.593Z"
+  },
+  {
+   "id": 36,
+   "sake_id": 4,
+   "delta": 7,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 37,
+   "sake_id": 5,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 53000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T08:29:43.593Z"
+  },
+  {
+   "id": 38,
+   "sake_id": 5,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 53000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-15T07:48:43.593Z"
+  },
+  {
+   "id": 39,
+   "sake_id": 5,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 53000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-17T05:49:43.593Z"
+  },
+  {
+   "id": 40,
+   "sake_id": 5,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 53000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-10T10:19:43.593Z"
+  },
+  {
+   "id": 41,
+   "sake_id": 5,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 53000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T12:12:43.593Z"
+  },
+  {
+   "id": 42,
+   "sake_id": 5,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 53000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T06:58:43.593Z"
+  },
+  {
+   "id": 43,
+   "sake_id": 5,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 53000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-30T04:13:43.593Z"
+  },
+  {
+   "id": 44,
+   "sake_id": 5,
+   "delta": 18,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 45,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-11T04:29:43.593Z"
+  },
+  {
+   "id": 46,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T08:20:43.593Z"
+  },
+  {
+   "id": 47,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T05:34:43.593Z"
+  },
+  {
+   "id": 48,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-18T06:43:43.593Z"
+  },
+  {
+   "id": 49,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T06:33:43.593Z"
+  },
+  {
+   "id": 50,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-16T11:07:43.593Z"
+  },
+  {
+   "id": 51,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-01T13:06:43.593Z"
+  },
+  {
+   "id": 52,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-29T03:30:43.593Z"
+  },
+  {
+   "id": 53,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-18T11:48:43.593Z"
+  },
+  {
+   "id": 54,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-18T12:55:43.593Z"
+  },
+  {
+   "id": 55,
+   "sake_id": 6,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-18T07:33:43.593Z"
+  },
+  {
+   "id": 56,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-20T09:31:43.593Z"
+  },
+  {
+   "id": 57,
+   "sake_id": 6,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-29T06:04:43.593Z"
+  },
+  {
+   "id": 58,
+   "sake_id": 6,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 200000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-12T03:06:43.593Z"
+  },
+  {
+   "id": 59,
+   "sake_id": 6,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-11T08:50:43.593Z"
+  },
+  {
+   "id": 60,
+   "sake_id": 6,
+   "delta": 20,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 61,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-26T04:07:43.593Z"
+  },
+  {
+   "id": 62,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-02T08:06:43.593Z"
+  },
+  {
+   "id": 63,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-14T10:00:43.593Z"
+  },
+  {
+   "id": 64,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-27T03:17:43.593Z"
+  },
+  {
+   "id": 65,
+   "sake_id": 7,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-18T10:47:43.593Z"
+  },
+  {
+   "id": 66,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-23T08:09:43.593Z"
+  },
+  {
+   "id": 67,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-13T08:05:43.593Z"
+  },
+  {
+   "id": 68,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-15T03:14:43.593Z"
+  },
+  {
+   "id": 69,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-14T04:27:43.593Z"
+  },
+  {
+   "id": 70,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-10T11:18:43.593Z"
+  },
+  {
+   "id": 71,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-23T05:08:43.593Z"
+  },
+  {
+   "id": 72,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-22T07:56:43.593Z"
+  },
+  {
+   "id": 73,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T05:09:43.593Z"
+  },
+  {
+   "id": 74,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T05:08:43.593Z"
+  },
+  {
+   "id": 75,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-20T03:24:43.593Z"
+  },
+  {
+   "id": 76,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T10:49:43.593Z"
+  },
+  {
+   "id": 77,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-22T09:23:43.593Z"
+  },
+  {
+   "id": 78,
+   "sake_id": 7,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-07T06:24:43.593Z"
+  },
+  {
+   "id": 79,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-03T10:15:43.593Z"
+  },
+  {
+   "id": 80,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-08T07:46:43.593Z"
+  },
+  {
+   "id": 81,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-24T07:42:43.593Z"
+  },
+  {
+   "id": 82,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-04T04:47:43.593Z"
+  },
+  {
+   "id": 83,
+   "sake_id": 7,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-24T09:32:43.593Z"
+  },
+  {
+   "id": 84,
+   "sake_id": 7,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 29000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-30T09:56:43.593Z"
+  },
+  {
+   "id": 85,
+   "sake_id": 7,
+   "delta": 38,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 86,
+   "sake_id": 8,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 89000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-19T04:37:43.593Z"
+  },
+  {
+   "id": 87,
+   "sake_id": 8,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 142000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-01T09:28:43.593Z"
+  },
+  {
+   "id": 88,
+   "sake_id": 8,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 89000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-07T08:51:43.593Z"
+  },
+  {
+   "id": 89,
+   "sake_id": 8,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 89000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-01T03:48:43.593Z"
+  },
+  {
+   "id": 90,
+   "sake_id": 8,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 142000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T11:48:43.593Z"
+  },
+  {
+   "id": 91,
+   "sake_id": 8,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 89000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-15T09:47:43.593Z"
+  },
+  {
+   "id": 92,
+   "sake_id": 8,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 142000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T04:49:43.593Z"
+  },
+  {
+   "id": 93,
+   "sake_id": 8,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 142000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-13T04:59:43.593Z"
+  },
+  {
+   "id": 94,
+   "sake_id": 8,
+   "delta": 14,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 95,
+   "sake_id": 9,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-05T07:51:43.593Z"
+  },
+  {
+   "id": 96,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-11T12:01:43.593Z"
+  },
+  {
+   "id": 97,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 27000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-29T13:40:43.593Z"
+  },
+  {
+   "id": 98,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 27000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-22T10:01:43.593Z"
+  },
+  {
+   "id": 99,
+   "sake_id": 9,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 27000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-08T13:39:43.593Z"
+  },
+  {
+   "id": 100,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 27000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-02T10:14:43.593Z"
+  },
+  {
+   "id": 101,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-15T11:37:43.593Z"
+  },
+  {
+   "id": 102,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-05T05:45:43.593Z"
+  },
+  {
+   "id": 103,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 27000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-12T07:45:43.593Z"
+  },
+  {
+   "id": 104,
+   "sake_id": 9,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-02T07:54:43.593Z"
+  },
+  {
+   "id": 105,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-29T13:34:43.593Z"
+  },
+  {
+   "id": 106,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-28T06:24:43.593Z"
+  },
+  {
+   "id": 107,
+   "sake_id": 9,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-06T04:31:43.593Z"
+  },
+  {
+   "id": 108,
+   "sake_id": 9,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 43000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-29T04:15:43.593Z"
+  },
+  {
+   "id": 109,
+   "sake_id": 9,
+   "delta": 25,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 110,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-16T13:34:43.593Z"
+  },
+  {
+   "id": 111,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-04T08:48:43.593Z"
+  },
+  {
+   "id": 112,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-25T12:51:43.593Z"
+  },
+  {
+   "id": 113,
+   "sake_id": 10,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-12T06:18:43.593Z"
+  },
+  {
+   "id": 114,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-05T08:10:43.593Z"
+  },
+  {
+   "id": 115,
+   "sake_id": 10,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-29T08:13:43.593Z"
+  },
+  {
+   "id": 116,
+   "sake_id": 10,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-28T10:14:43.593Z"
+  },
+  {
+   "id": 117,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-05T09:08:43.593Z"
+  },
+  {
+   "id": 118,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-09T05:16:43.593Z"
+  },
+  {
+   "id": 119,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-15T03:31:43.593Z"
+  },
+  {
+   "id": 120,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 46000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-20T07:28:43.593Z"
+  },
+  {
+   "id": 121,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-11T07:57:43.593Z"
+  },
+  {
+   "id": 122,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T12:29:43.593Z"
+  },
+  {
+   "id": 123,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-15T11:23:43.593Z"
+  },
+  {
+   "id": 124,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T05:11:43.593Z"
+  },
+  {
+   "id": 125,
+   "sake_id": 10,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 74000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T13:46:43.593Z"
+  },
+  {
+   "id": 126,
+   "sake_id": 10,
+   "delta": 24,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 127,
+   "sake_id": 11,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 42000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-24T05:12:43.593Z"
+  },
+  {
+   "id": 128,
+   "sake_id": 11,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 42000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T07:09:43.593Z"
+  },
+  {
+   "id": 129,
+   "sake_id": 11,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 42000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T05:25:43.593Z"
+  },
+  {
+   "id": 130,
+   "sake_id": 11,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 42000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-11T07:42:43.593Z"
+  },
+  {
+   "id": 131,
+   "sake_id": 11,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 42000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-06T11:13:43.593Z"
+  },
+  {
+   "id": 132,
+   "sake_id": 11,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 26000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-01T03:35:43.593Z"
+  },
+  {
+   "id": 133,
+   "sake_id": 11,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 26000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-17T06:37:43.593Z"
+  },
+  {
+   "id": 134,
+   "sake_id": 11,
+   "delta": 22,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 135,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-18T07:51:43.593Z"
+  },
+  {
+   "id": 136,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-07T08:23:43.593Z"
+  },
+  {
+   "id": 137,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-10-31T08:26:43.593Z"
+  },
+  {
+   "id": 138,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T03:07:43.593Z"
+  },
+  {
+   "id": 139,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-11T05:52:43.593Z"
+  },
+  {
+   "id": 140,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-03T07:47:43.593Z"
+  },
+  {
+   "id": 141,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-28T03:19:43.593Z"
+  },
+  {
+   "id": 142,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-30T13:47:43.593Z"
+  },
+  {
+   "id": 143,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T04:55:43.593Z"
+  },
+  {
+   "id": 144,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-06T06:52:43.593Z"
+  },
+  {
+   "id": 145,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T03:28:43.593Z"
+  },
+  {
+   "id": 146,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-10T04:31:43.593Z"
+  },
+  {
+   "id": 147,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-28T06:48:43.593Z"
+  },
+  {
+   "id": 148,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-17T10:04:43.593Z"
+  },
+  {
+   "id": 149,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-06T06:35:43.593Z"
+  },
+  {
+   "id": 150,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-02T13:28:43.593Z"
+  },
+  {
+   "id": 151,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-23T05:39:43.593Z"
+  },
+  {
+   "id": 152,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-14T06:24:43.593Z"
+  },
+  {
+   "id": 153,
+   "sake_id": 12,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-18T13:35:43.593Z"
+  },
+  {
+   "id": 154,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-10T09:18:43.593Z"
+  },
+  {
+   "id": 155,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-09T08:04:43.593Z"
+  },
+  {
+   "id": 156,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-11T13:28:43.593Z"
+  },
+  {
+   "id": 157,
+   "sake_id": 12,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 56000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T08:17:43.593Z"
+  },
+  {
+   "id": 158,
+   "sake_id": 12,
+   "delta": 34,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 159,
+   "sake_id": 13,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 39000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-10T08:28:43.593Z"
+  },
+  {
+   "id": 160,
+   "sake_id": 13,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-20T10:14:43.593Z"
+  },
+  {
+   "id": 161,
+   "sake_id": 13,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 39000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-16T09:09:43.593Z"
+  },
+  {
+   "id": 162,
+   "sake_id": 13,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-02T08:59:43.593Z"
+  },
+  {
+   "id": 163,
+   "sake_id": 13,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T06:44:43.593Z"
+  },
+  {
+   "id": 164,
+   "sake_id": 13,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T11:01:43.593Z"
+  },
+  {
+   "id": 165,
+   "sake_id": 13,
+   "delta": 17,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 166,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-22T05:00:43.593Z"
+  },
+  {
+   "id": 167,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-14T05:09:43.593Z"
+  },
+  {
+   "id": 168,
+   "sake_id": 14,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-18T13:39:43.593Z"
+  },
+  {
+   "id": 169,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-21T10:42:43.593Z"
+  },
+  {
+   "id": 170,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-15T09:22:43.593Z"
+  },
+  {
+   "id": 171,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-14T05:09:43.593Z"
+  },
+  {
+   "id": 172,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-19T06:32:43.593Z"
+  },
+  {
+   "id": 173,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-29T05:03:43.593Z"
+  },
+  {
+   "id": 174,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-14T03:15:43.593Z"
+  },
+  {
+   "id": 175,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-12T05:41:43.593Z"
+  },
+  {
+   "id": 176,
+   "sake_id": 14,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-28T09:41:43.593Z"
+  },
+  {
+   "id": 177,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-22T05:40:43.593Z"
+  },
+  {
+   "id": 178,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T11:20:43.593Z"
+  },
+  {
+   "id": 179,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-29T08:11:43.593Z"
+  },
+  {
+   "id": 180,
+   "sake_id": 14,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T07:59:43.593Z"
+  },
+  {
+   "id": 181,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-21T03:52:43.593Z"
+  },
+  {
+   "id": 182,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-04T04:12:43.593Z"
+  },
+  {
+   "id": 183,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-16T08:16:43.593Z"
+  },
+  {
+   "id": 184,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-19T09:30:43.593Z"
+  },
+  {
+   "id": 185,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-29T08:09:43.593Z"
+  },
+  {
+   "id": 186,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-23T10:17:43.593Z"
+  },
+  {
+   "id": 187,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T12:45:43.593Z"
+  },
+  {
+   "id": 188,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-16T10:25:43.593Z"
+  },
+  {
+   "id": 189,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 59000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T03:29:43.593Z"
+  },
+  {
+   "id": 190,
+   "sake_id": 14,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-07T04:28:43.593Z"
+  },
+  {
+   "id": 191,
+   "sake_id": 14,
+   "delta": 28,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 192,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-25T08:57:43.593Z"
+  },
+  {
+   "id": 193,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-14T11:53:43.593Z"
+  },
+  {
+   "id": 194,
+   "sake_id": 15,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-03T10:31:43.593Z"
+  },
+  {
+   "id": 195,
+   "sake_id": 15,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-11T10:29:43.593Z"
+  },
+  {
+   "id": 196,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T13:05:43.593Z"
+  },
+  {
+   "id": 197,
+   "sake_id": 15,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-04T08:18:43.593Z"
+  },
+  {
+   "id": 198,
+   "sake_id": 15,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 22000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-25T12:58:43.593Z"
+  },
+  {
+   "id": 199,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-08T09:56:43.593Z"
+  },
+  {
+   "id": 200,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-07T13:40:43.593Z"
+  },
+  {
+   "id": 201,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 22000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-14T11:00:43.593Z"
+  },
+  {
+   "id": 202,
+   "sake_id": 15,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 22000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-30T11:33:43.593Z"
+  },
+  {
+   "id": 203,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T05:38:43.593Z"
+  },
+  {
+   "id": 204,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-25T05:23:43.593Z"
+  },
+  {
+   "id": 205,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 35000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-24T05:12:43.593Z"
+  },
+  {
+   "id": 206,
+   "sake_id": 15,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 22000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-04T08:20:43.593Z"
+  },
+  {
+   "id": 207,
+   "sake_id": 15,
+   "delta": 38,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 208,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T05:57:43.593Z"
+  },
+  {
+   "id": 209,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T03:46:43.593Z"
+  },
+  {
+   "id": 210,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-10T13:28:43.593Z"
+  },
+  {
+   "id": 211,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-15T12:05:43.593Z"
+  },
+  {
+   "id": 212,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-27T08:28:43.593Z"
+  },
+  {
+   "id": 213,
+   "sake_id": 16,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-27T12:00:43.593Z"
+  },
+  {
+   "id": 214,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 72000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-16T13:34:43.593Z"
+  },
+  {
+   "id": 215,
+   "sake_id": 16,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T12:18:43.593Z"
+  },
+  {
+   "id": 216,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 72000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-23T11:24:43.593Z"
+  },
+  {
+   "id": 217,
+   "sake_id": 16,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T07:58:43.593Z"
+  },
+  {
+   "id": 218,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 72000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-10-31T04:32:43.593Z"
+  },
+  {
+   "id": 219,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T05:36:43.593Z"
+  },
+  {
+   "id": 220,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 72000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-09T09:57:43.593Z"
+  },
+  {
+   "id": 221,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T13:44:43.593Z"
+  },
+  {
+   "id": 222,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-04T10:42:43.593Z"
+  },
+  {
+   "id": 223,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-22T11:05:43.593Z"
+  },
+  {
+   "id": 224,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-16T13:23:43.593Z"
+  },
+  {
+   "id": 225,
+   "sake_id": 16,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-25T12:02:43.593Z"
+  },
+  {
+   "id": 226,
+   "sake_id": 16,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 115000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-09T04:47:43.593Z"
+  },
+  {
+   "id": 227,
+   "sake_id": 16,
+   "delta": 26,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 228,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-27T10:59:43.593Z"
+  },
+  {
+   "id": 229,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 28000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-15T08:24:43.593Z"
+  },
+  {
+   "id": 230,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-14T03:35:43.593Z"
+  },
+  {
+   "id": 231,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T05:17:43.593Z"
+  },
+  {
+   "id": 232,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-09T10:57:43.593Z"
+  },
+  {
+   "id": 233,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-05T12:34:43.593Z"
+  },
+  {
+   "id": 234,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-07T08:32:43.593Z"
+  },
+  {
+   "id": 235,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 28000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-10T06:42:43.593Z"
+  },
+  {
+   "id": 236,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 28000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-06T12:06:43.593Z"
+  },
+  {
+   "id": 237,
+   "sake_id": 17,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 28000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-11T12:35:43.593Z"
+  },
+  {
+   "id": 238,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-23T05:38:43.593Z"
+  },
+  {
+   "id": 239,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-06T07:29:43.593Z"
+  },
+  {
+   "id": 240,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-06T06:36:43.593Z"
+  },
+  {
+   "id": 241,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T11:28:43.593Z"
+  },
+  {
+   "id": 242,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 28000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-09T11:40:43.593Z"
+  },
+  {
+   "id": 243,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-02T05:36:43.593Z"
+  },
+  {
+   "id": 244,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-16T03:19:43.593Z"
+  },
+  {
+   "id": 245,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 28000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-15T08:51:43.593Z"
+  },
+  {
+   "id": 246,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-15T04:40:43.593Z"
+  },
+  {
+   "id": 247,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-20T13:48:43.593Z"
+  },
+  {
+   "id": 248,
+   "sake_id": 17,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-10T08:07:43.593Z"
+  },
+  {
+   "id": 249,
+   "sake_id": 17,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 45000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T08:58:43.593Z"
+  },
+  {
+   "id": 250,
+   "sake_id": 17,
+   "delta": 32,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 251,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 32000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-05T12:38:43.593Z"
+  },
+  {
+   "id": 252,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T06:04:43.593Z"
+  },
+  {
+   "id": 253,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 32000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-09T11:51:43.593Z"
+  },
+  {
+   "id": 254,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T05:21:43.593Z"
+  },
+  {
+   "id": 255,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-10T08:06:43.593Z"
+  },
+  {
+   "id": 256,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-04T05:43:43.593Z"
+  },
+  {
+   "id": 257,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 32000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-15T12:59:43.593Z"
+  },
+  {
+   "id": 258,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 32000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-27T11:04:43.593Z"
+  },
+  {
+   "id": 259,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T03:33:43.593Z"
+  },
+  {
+   "id": 260,
+   "sake_id": 18,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T10:54:43.593Z"
+  },
+  {
+   "id": 261,
+   "sake_id": 18,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T10:26:43.593Z"
+  },
+  {
+   "id": 262,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-16T05:58:43.593Z"
+  },
+  {
+   "id": 263,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-18T09:52:43.593Z"
+  },
+  {
+   "id": 264,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 32000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-18T11:19:43.593Z"
+  },
+  {
+   "id": 265,
+   "sake_id": 18,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 51000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-20T09:07:43.593Z"
+  },
+  {
+   "id": 266,
+   "sake_id": 18,
+   "delta": 23,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 267,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-05T09:42:43.593Z"
+  },
+  {
+   "id": 268,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 158000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-12T06:51:43.593Z"
+  },
+  {
+   "id": 269,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T04:06:43.593Z"
+  },
+  {
+   "id": 270,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 158000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-29T08:03:43.593Z"
+  },
+  {
+   "id": 271,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-01T09:32:43.593Z"
+  },
+  {
+   "id": 272,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T04:21:43.593Z"
+  },
+  {
+   "id": 273,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T12:32:43.593Z"
+  },
+  {
+   "id": 274,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 158000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-14T07:27:43.593Z"
+  },
+  {
+   "id": 275,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-05T10:54:43.593Z"
+  },
+  {
+   "id": 276,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-29T07:22:43.593Z"
+  },
+  {
+   "id": 277,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-02T08:49:43.593Z"
+  },
+  {
+   "id": 278,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T09:10:43.593Z"
+  },
+  {
+   "id": 279,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-18T05:27:43.593Z"
+  },
+  {
+   "id": 280,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-18T13:28:43.593Z"
+  },
+  {
+   "id": 281,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-16T08:19:43.593Z"
+  },
+  {
+   "id": 282,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-19T09:40:43.593Z"
+  },
+  {
+   "id": 283,
+   "sake_id": 19,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-09T07:37:43.593Z"
+  },
+  {
+   "id": 284,
+   "sake_id": 19,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-06T05:19:43.593Z"
+  },
+  {
+   "id": 285,
+   "sake_id": 19,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 158000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-14T03:14:43.593Z"
+  },
+  {
+   "id": 286,
+   "sake_id": 19,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 253000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-04T07:11:43.593Z"
+  },
+  {
+   "id": 287,
+   "sake_id": 19,
+   "delta": 24,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 288,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 49000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-16T06:30:43.593Z"
+  },
+  {
+   "id": 289,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 49000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-28T09:03:43.593Z"
+  },
+  {
+   "id": 290,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-29T08:31:43.593Z"
+  },
+  {
+   "id": 291,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 49000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-10-31T13:56:43.593Z"
+  },
+  {
+   "id": 292,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 49000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-11T10:01:43.593Z"
+  },
+  {
+   "id": 293,
+   "sake_id": 20,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-05T04:33:43.593Z"
+  },
+  {
+   "id": 294,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 49000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-21T09:19:43.593Z"
+  },
+  {
+   "id": 295,
+   "sake_id": 20,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-12T12:49:43.593Z"
+  },
+  {
+   "id": 296,
+   "sake_id": 20,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T12:40:43.593Z"
+  },
+  {
+   "id": 297,
+   "sake_id": 20,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 49000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-12T12:29:43.593Z"
+  },
+  {
+   "id": 298,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-15T08:40:43.593Z"
+  },
+  {
+   "id": 299,
+   "sake_id": 20,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-08T10:16:43.593Z"
+  },
+  {
+   "id": 300,
+   "sake_id": 20,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T13:25:43.593Z"
+  },
+  {
+   "id": 301,
+   "sake_id": 20,
+   "delta": 25,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 302,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-24T09:06:43.593Z"
+  },
+  {
+   "id": 303,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-03T04:18:43.593Z"
+  },
+  {
+   "id": 304,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T11:57:43.593Z"
+  },
+  {
+   "id": 305,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-15T13:10:43.593Z"
+  },
+  {
+   "id": 306,
+   "sake_id": 21,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 44000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-19T11:50:43.593Z"
+  },
+  {
+   "id": 307,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-20T04:17:43.593Z"
+  },
+  {
+   "id": 308,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-16T04:14:43.593Z"
+  },
+  {
+   "id": 309,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 44000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-11T12:09:43.593Z"
+  },
+  {
+   "id": 310,
+   "sake_id": 21,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-17T09:18:43.593Z"
+  },
+  {
+   "id": 311,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-07T11:49:43.593Z"
+  },
+  {
+   "id": 312,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-02T08:27:43.593Z"
+  },
+  {
+   "id": 313,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 44000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-02T05:13:43.593Z"
+  },
+  {
+   "id": 314,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 44000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-19T05:51:43.593Z"
+  },
+  {
+   "id": 315,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-18T04:08:43.593Z"
+  },
+  {
+   "id": 316,
+   "sake_id": 21,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 70000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-27T11:37:43.593Z"
+  },
+  {
+   "id": 317,
+   "sake_id": 21,
+   "delta": 21,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 318,
+   "sake_id": 22,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 23000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-17T10:26:43.593Z"
+  },
+  {
+   "id": 319,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 23000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-04T07:19:43.593Z"
+  },
+  {
+   "id": 320,
+   "sake_id": 22,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T05:24:43.593Z"
+  },
+  {
+   "id": 321,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-12T08:53:43.593Z"
+  },
+  {
+   "id": 322,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T12:05:43.593Z"
+  },
+  {
+   "id": 323,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 23000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-12T05:26:43.593Z"
+  },
+  {
+   "id": 324,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 23000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-07T11:32:43.593Z"
+  },
+  {
+   "id": 325,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-23T12:28:43.593Z"
+  },
+  {
+   "id": 326,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-08T10:29:43.593Z"
+  },
+  {
+   "id": 327,
+   "sake_id": 22,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-24T03:05:43.593Z"
+  },
+  {
+   "id": 328,
+   "sake_id": 22,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-07T03:04:43.593Z"
+  },
+  {
+   "id": 329,
+   "sake_id": 22,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 37000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T08:56:43.593Z"
+  },
+  {
+   "id": 330,
+   "sake_id": 22,
+   "delta": 16,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 331,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-21T07:36:43.593Z"
+  },
+  {
+   "id": 332,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-17T03:35:43.593Z"
+  },
+  {
+   "id": 333,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-16T07:23:43.593Z"
+  },
+  {
+   "id": 334,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-28T05:04:43.593Z"
+  },
+  {
+   "id": 335,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-27T04:41:43.593Z"
+  },
+  {
+   "id": 336,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-19T07:42:43.593Z"
+  },
+  {
+   "id": 337,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-08T05:06:43.593Z"
+  },
+  {
+   "id": 338,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-04T09:09:43.593Z"
+  },
+  {
+   "id": 339,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-02T13:58:43.593Z"
+  },
+  {
+   "id": 340,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-03T08:31:43.593Z"
+  },
+  {
+   "id": 341,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-07T12:01:43.593Z"
+  },
+  {
+   "id": 342,
+   "sake_id": 23,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-04T10:01:43.593Z"
+  },
+  {
+   "id": 343,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-01T06:47:43.593Z"
+  },
+  {
+   "id": 344,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T09:31:43.593Z"
+  },
+  {
+   "id": 345,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-11T10:34:43.593Z"
+  },
+  {
+   "id": 346,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-07T05:50:43.593Z"
+  },
+  {
+   "id": 347,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-23T04:36:43.593Z"
+  },
+  {
+   "id": 348,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-11T08:39:43.593Z"
+  },
+  {
+   "id": 349,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-22T10:12:43.593Z"
+  },
+  {
+   "id": 350,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-16T08:17:43.593Z"
+  },
+  {
+   "id": 351,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-28T09:03:43.593Z"
+  },
+  {
+   "id": 352,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-22T12:52:43.593Z"
+  },
+  {
+   "id": 353,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-14T06:40:43.593Z"
+  },
+  {
+   "id": 354,
+   "sake_id": 23,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 58000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-23T07:29:43.593Z"
+  },
+  {
+   "id": 355,
+   "sake_id": 23,
+   "delta": 37,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 356,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-15T13:21:43.593Z"
+  },
+  {
+   "id": 357,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 96000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-26T10:33:43.593Z"
+  },
+  {
+   "id": 358,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 96000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-05T13:26:43.593Z"
+  },
+  {
+   "id": 359,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-09T12:46:43.593Z"
+  },
+  {
+   "id": 360,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T09:55:43.593Z"
+  },
+  {
+   "id": 361,
+   "sake_id": 24,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T07:57:43.593Z"
+  },
+  {
+   "id": 362,
+   "sake_id": 24,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-04T03:18:43.593Z"
+  },
+  {
+   "id": 363,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T10:36:43.593Z"
+  },
+  {
+   "id": 364,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 96000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-12T12:32:43.593Z"
+  },
+  {
+   "id": 365,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-07T08:21:43.593Z"
+  },
+  {
+   "id": 366,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-10T04:13:43.593Z"
+  },
+  {
+   "id": 367,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-14T06:45:43.593Z"
+  },
+  {
+   "id": 368,
+   "sake_id": 24,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-20T09:56:43.593Z"
+  },
+  {
+   "id": 369,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 154000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-16T12:28:43.593Z"
+  },
+  {
+   "id": 370,
+   "sake_id": 24,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 96000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-20T12:53:43.593Z"
+  },
+  {
+   "id": 371,
+   "sake_id": 24,
+   "delta": 20,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 372,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-29T12:46:43.593Z"
+  },
+  {
+   "id": 373,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 99000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-24T05:11:43.593Z"
+  },
+  {
+   "id": 374,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 99000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T04:29:43.593Z"
+  },
+  {
+   "id": 375,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-03T06:32:43.593Z"
+  },
+  {
+   "id": 376,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-11T11:52:43.593Z"
+  },
+  {
+   "id": 377,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-25T07:18:43.593Z"
+  },
+  {
+   "id": 378,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 62000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-19T11:28:43.593Z"
+  },
+  {
+   "id": 379,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 99000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-06T05:49:43.593Z"
+  },
+  {
+   "id": 380,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 99000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-24T08:23:43.593Z"
+  },
+  {
+   "id": 381,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 99000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-15T11:05:43.593Z"
+  },
+  {
+   "id": 382,
+   "sake_id": 25,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 99000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-22T11:02:43.593Z"
+  },
+  {
+   "id": 383,
+   "sake_id": 25,
+   "delta": 13,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 384,
+   "sake_id": 26,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-08T12:59:43.593Z"
+  },
+  {
+   "id": 385,
+   "sake_id": 26,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-20T07:38:43.593Z"
+  },
+  {
+   "id": 386,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-03T06:50:43.593Z"
+  },
+  {
+   "id": 387,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-02T07:06:43.593Z"
+  },
+  {
+   "id": 388,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-12T04:01:43.593Z"
+  },
+  {
+   "id": 389,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-22T11:22:43.593Z"
+  },
+  {
+   "id": 390,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-23T09:33:43.593Z"
+  },
+  {
+   "id": 391,
+   "sake_id": 26,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-04T12:21:43.593Z"
+  },
+  {
+   "id": 392,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-25T09:01:43.593Z"
+  },
+  {
+   "id": 393,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-04T04:52:43.593Z"
+  },
+  {
+   "id": 394,
+   "sake_id": 26,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-20T04:10:43.593Z"
+  },
+  {
+   "id": 395,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-10T07:08:43.593Z"
+  },
+  {
+   "id": 396,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T06:35:43.593Z"
+  },
+  {
+   "id": 397,
+   "sake_id": 26,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-05T05:21:43.593Z"
+  },
+  {
+   "id": 398,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-24T08:27:43.593Z"
+  },
+  {
+   "id": 399,
+   "sake_id": 26,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-18T08:25:43.593Z"
+  },
+  {
+   "id": 400,
+   "sake_id": 26,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 31000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-18T03:08:43.593Z"
+  },
+  {
+   "id": 401,
+   "sake_id": 26,
+   "delta": 32,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 402,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-03T04:50:43.593Z"
+  },
+  {
+   "id": 403,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-01T07:06:43.593Z"
+  },
+  {
+   "id": 404,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-09T08:40:43.593Z"
+  },
+  {
+   "id": 405,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-03T04:27:43.593Z"
+  },
+  {
+   "id": 406,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-19T07:39:43.593Z"
+  },
+  {
+   "id": 407,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-11T08:16:43.593Z"
+  },
+  {
+   "id": 408,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-26T09:17:43.593Z"
+  },
+  {
+   "id": 409,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-12T10:33:43.593Z"
+  },
+  {
+   "id": 410,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T13:48:43.593Z"
+  },
+  {
+   "id": 411,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-21T10:32:43.593Z"
+  },
+  {
+   "id": 412,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-25T05:20:43.593Z"
+  },
+  {
+   "id": 413,
+   "sake_id": 27,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-25T05:19:43.593Z"
+  },
+  {
+   "id": 414,
+   "sake_id": 27,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-11T04:17:43.593Z"
+  },
+  {
+   "id": 415,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-05T05:43:43.593Z"
+  },
+  {
+   "id": 416,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-02T07:26:43.593Z"
+  },
+  {
+   "id": 417,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-14T11:01:43.593Z"
+  },
+  {
+   "id": 418,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T12:47:43.593Z"
+  },
+  {
+   "id": 419,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-27T12:55:43.593Z"
+  },
+  {
+   "id": 420,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-25T11:25:43.593Z"
+  },
+  {
+   "id": 421,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 78000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-22T09:50:43.593Z"
+  },
+  {
+   "id": 422,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-12T10:16:43.593Z"
+  },
+  {
+   "id": 423,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-07T05:48:43.593Z"
+  },
+  {
+   "id": 424,
+   "sake_id": 27,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 125000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-12T09:44:43.593Z"
+  },
+  {
+   "id": 425,
+   "sake_id": 27,
+   "delta": 25,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 426,
+   "sake_id": 28,
+   "delta": 6,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 427,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-24T04:24:43.593Z"
+  },
+  {
+   "id": 428,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-19T13:09:43.593Z"
+  },
+  {
+   "id": 429,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-09T08:37:43.593Z"
+  },
+  {
+   "id": 430,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-10T05:34:43.593Z"
+  },
+  {
+   "id": 431,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-29T08:31:43.593Z"
+  },
+  {
+   "id": 432,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-10T08:08:43.593Z"
+  },
+  {
+   "id": 433,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-25T08:30:43.593Z"
+  },
+  {
+   "id": 434,
+   "sake_id": 29,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-20T04:54:43.593Z"
+  },
+  {
+   "id": 435,
+   "sake_id": 29,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-21T12:16:43.593Z"
+  },
+  {
+   "id": 436,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-20T06:10:43.593Z"
+  },
+  {
+   "id": 437,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-14T06:46:43.593Z"
+  },
+  {
+   "id": 438,
+   "sake_id": 29,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T08:39:43.593Z"
+  },
+  {
+   "id": 439,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T11:38:43.593Z"
+  },
+  {
+   "id": 440,
+   "sake_id": 29,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-22T03:39:43.593Z"
+  },
+  {
+   "id": 441,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-11T06:55:43.593Z"
+  },
+  {
+   "id": 442,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-05T07:51:43.593Z"
+  },
+  {
+   "id": 443,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-19T04:53:43.593Z"
+  },
+  {
+   "id": 444,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-06T11:30:43.593Z"
+  },
+  {
+   "id": 445,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-18T10:21:43.593Z"
+  },
+  {
+   "id": 446,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-12-13T11:58:43.593Z"
+  },
+  {
+   "id": 447,
+   "sake_id": 29,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 41000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-14T04:03:43.593Z"
+  },
+  {
+   "id": 448,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-20T05:02:43.593Z"
+  },
+  {
+   "id": 449,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-25T07:25:43.593Z"
+  },
+  {
+   "id": 450,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-16T07:22:43.593Z"
+  },
+  {
+   "id": 451,
+   "sake_id": 29,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 66000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T05:33:43.593Z"
+  },
+  {
+   "id": 452,
+   "sake_id": 29,
+   "delta": 35,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  },
+  {
+   "id": 453,
+   "sake_id": 30,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 54000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-26T12:28:43.593Z"
+  },
+  {
+   "id": 454,
+   "sake_id": 30,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 34000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-01T07:15:43.593Z"
+  },
+  {
+   "id": 455,
+   "sake_id": 30,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 34000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-18T03:33:43.593Z"
+  },
+  {
+   "id": 456,
+   "sake_id": 30,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 34000,
+   "price_mode": "RETAIL",
+   "device": "시드",
+   "created_at": "2026-11-21T10:36:43.593Z"
+  },
+  {
+   "id": 457,
+   "sake_id": 30,
+   "delta": -2,
+   "reason": "SALE",
+   "unit_price": 54000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-17T03:45:43.593Z"
+  },
+  {
+   "id": 458,
+   "sake_id": 30,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 54000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-11-28T06:58:43.593Z"
+  },
+  {
+   "id": 459,
+   "sake_id": 30,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 54000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T04:29:43.593Z"
+  },
+  {
+   "id": 460,
+   "sake_id": 30,
+   "delta": -1,
+   "reason": "SALE",
+   "unit_price": 54000,
+   "price_mode": "DINE",
+   "device": "시드",
+   "created_at": "2026-12-21T11:16:43.593Z"
+  },
+  {
+   "id": 461,
+   "sake_id": 30,
+   "delta": 13,
+   "reason": "RESTOCK",
+   "unit_price": null,
+   "price_mode": null,
+   "device": "시드",
+   "created_at": "2026-10-29T09:30:43.593Z"
+  }
+ ],
+ "qr_code": [],
+ "setting": [
+  {
+   "key": "mode.token.DINE",
+   "value": "KTErZWzT5prr",
+   "updated_at": "2026-12-29T09:30:43.344Z"
+  },
+  {
+   "key": "mode.token.RETAIL",
+   "value": "7F6FSm5xYiEj",
+   "updated_at": "2026-12-29T09:30:43.359Z"
+  }
+ ],
+ "change_log": []
+}

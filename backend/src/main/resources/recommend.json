@@ -1,0 +1,138 @@
+{
+  "_comment": "설문형 추천 설정. 관리자 추천 설정 화면(A-009, 확장)도 이 구조를 그대로 편집한다. 축 순서: 단맛 · 드라이 · 산미 · 감칠맛 · 바디 · 향 (1~5)",
+  "axes": ["단맛", "드라이", "산미", "감칠맛", "바디", "향"],
+  "styles": [
+    { "key": "light",  "label": "가볍고 깔끔",   "vector": [2, 4, 3, 2, 2, 2] },
+    { "key": "fruity", "label": "화사한 과일향", "vector": [3, 3, 3, 2, 2, 5] },
+    { "key": "sweet",  "label": "부드럽고 달콤", "vector": [4, 2, 2, 3, 3, 3] },
+    { "key": "rich",   "label": "진하고 감칠맛", "vector": [2, 3, 3, 5, 5, 2] }
+  ],
+  "priceBands": [
+    { "key": "p1", "label": "3만 원 미만",   "min": 0,      "max": 29999 },
+    { "key": "p2", "label": "3~5만 원",      "min": 30000,  "max": 49999 },
+    { "key": "p3", "label": "5~10만 원",     "min": 50000,  "max": 99999 },
+    { "key": "p4", "label": "10만 원 이상",  "min": 100000, "max": null }
+  ],
+  "scoring": {
+    "tasteWeight": 0.6,
+    "tagWeight": 0.3,
+    "noTagScore": 0.5,
+    "bonus": { "staffPick": 0.05, "beginnerTag": 0.05, "enthusiastLimited": 0.05 },
+    "beginnerTag": "입문",
+    "limitedTags": ["한정", "계절 한정"],
+    "maxPerBrewery": 2,
+    "wideThreshold": 0.6,
+    "wideCount": 5,
+    "narrowCount": 3,
+    "budgetRelax": 0.2,
+    "tasteCheckThreshold": 0.75,
+    "minTasteSimilarity": 0.7
+  },
+  "flows": [
+    {
+      "key": "taste",
+      "title": "내 취향에 맞는 사케 찾기",
+      "label": "TASTE",
+      "description": "경험과 좋아하는 맛, 향으로 찾아 드려요",
+      "questions": [
+        {
+          "key": "exp", "title": "사케를 얼마나 드셔 보셨나요?", "summary": false,
+          "options": [
+            { "key": "new",   "label": "거의 처음이에요",   "desc": "부담 없이 즐길 수 있는 사케부터", "profile": "beginner", "tags": ["입문"] },
+            { "key": "some",  "label": "가끔 마셔요",       "desc": "익숙한 맛에 새로움을 조금" },
+            { "key": "often", "label": "즐겨 마셔요",       "desc": "개성 있는 한 병을 찾고 있어요", "profile": "enthusiast" }
+          ]
+        },
+        {
+          "key": "style", "title": "어떤 맛에 끌리세요?", "summary": true,
+          "options": [
+            { "key": "light",  "label": "가볍고 깔끔",   "desc": "드라이하고 산뜻한 맛",        "style": "light" },
+            { "key": "fruity", "label": "화사한 과일향", "desc": "사과 · 멜론 같은 향긋함",      "style": "fruity" },
+            { "key": "sweet",  "label": "부드럽고 달콤", "desc": "은은한 단맛과 둥근 질감",      "style": "sweet" },
+            { "key": "rich",   "label": "진하고 감칠맛", "desc": "쌀의 감칠맛과 묵직한 바디",    "style": "rich" }
+          ]
+        },
+        {
+          "key": "aroma", "title": "향은 어느 쪽이 좋으세요?", "summary": true,
+          "options": [
+            { "key": "soft",   "label": "은은하게",   "desc": "음식을 방해하지 않는 차분한 향", "axis": { "index": 5, "value": 1 } },
+            { "key": "bright", "label": "화사하게",   "desc": "잔을 들면 퍼지는 풍성한 향",     "axis": { "index": 5, "value": 5 } },
+            { "key": "any",    "label": "상관없어요", "desc": "향보다 맛이 중요해요",           "axisWeight": { "index": 5, "weight": 0 } }
+          ]
+        },
+        { "key": "budget", "title": "예산은 어느 정도인가요?", "summary": true, "type": "budget" }
+      ]
+    },
+    {
+      "key": "food",
+      "title": "음식과 어울리는 사케 찾기",
+      "label": "PAIRING",
+      "description": "오늘 드실 음식에 맞춰 골라 드려요",
+      "questions": [
+        {
+          "key": "food", "title": "어떤 음식과 함께 하시나요?", "summary": true,
+          "options": [
+            { "key": "white", "label": "흰살생선 · 초밥",  "desc": "도미 · 광어 · 니기리",  "tags": ["흰살생선", "초밥"], "vector": [2, 4, 3, 2, 2, 2] },
+            { "key": "fatty", "label": "참치 · 기름진 생선", "desc": "오토로 · 방어 · 고등어", "tags": ["참치"],             "vector": [2, 3, 3, 5, 5, 2] },
+            { "key": "grill", "label": "구이 · 튀김",      "desc": "생선구이 · 덴푸라",     "tags": ["구이", "튀김"],     "vector": [2, 3, 3, 5, 5, 2] },
+            { "key": "sweet", "label": "디저트 · 기타",    "desc": "과일 · 단 음식",        "tags": ["디저트"],           "vector": [4, 2, 2, 3, 3, 3] }
+          ]
+        },
+        {
+          "key": "exp", "title": "사케를 얼마나 드셔 보셨나요?", "summary": false,
+          "options": [
+            { "key": "new",   "label": "거의 처음이에요", "desc": "부담 없이 즐길 수 있는 사케부터", "profile": "beginner", "tags": ["입문"] },
+            { "key": "some",  "label": "가끔 마셔요",     "desc": "익숙한 맛에 새로움을 조금" },
+            { "key": "often", "label": "즐겨 마셔요",     "desc": "개성 있는 한 병을 찾고 있어요", "profile": "enthusiast" }
+          ]
+        },
+        {
+          "key": "direction", "title": "맛은 어느 방향이 좋으세요?", "summary": true,
+          "options": [
+            { "key": "clean", "label": "깔끔함",        "desc": "음식 맛을 살려 주는 산뜻함", "vector": [2, 4, 3, 2, 2, 2] },
+            { "key": "rich",  "label": "풍부함",        "desc": "음식과 어우러지는 감칠맛",   "vector": [2, 3, 3, 5, 5, 2] },
+            { "key": "auto",  "label": "추천에 맡길게요", "desc": "음식에 맞춰 골라 주세요" }
+          ]
+        },
+        { "key": "budget", "title": "예산은 어느 정도인가요?", "summary": true, "type": "budget" }
+      ]
+    },
+    {
+      "key": "gift",
+      "title": "선물용 사케 찾기",
+      "label": "GIFT",
+      "description": "받는 분과 예산에 맞춰 골라 드려요",
+      "tasteWeight": 0.4,
+      "tagWeight": 0.5,
+      "questions": [
+        {
+          "key": "recipient", "title": "어떤 분께 드리나요?", "summary": true,
+          "options": [
+            { "key": "lover",    "label": "사케 애호가",          "desc": "특별한 한정판을 좋아하는 분", "profile": "enthusiast", "tags": ["애호가"] },
+            { "key": "beginner", "label": "사케 입문자",          "desc": "편하게 즐길 수 있는 사케",    "profile": "beginner", "tags": ["입문"] },
+            { "key": "wine",     "label": "와인을 좋아하는 분",   "desc": "과일향 · 산미가 살아 있는",   "tags": ["와인 애호가"], "vector": [3, 3, 3, 2, 2, 5] },
+            { "key": "business", "label": "비즈니스 · 어른",      "desc": "격식 있는 선물",              "tags": ["선물"] }
+          ]
+        },
+        { "key": "budget", "title": "예산은 어느 정도인가요?", "summary": true, "type": "budget" },
+        {
+          "key": "style", "title": "받는 분의 취향은요?", "summary": true,
+          "options": [
+            { "key": "light",  "label": "가볍고 깔끔",   "desc": "드라이하고 산뜻한 맛",     "style": "light" },
+            { "key": "fruity", "label": "화사한 과일향", "desc": "사과 · 멜론 같은 향긋함",   "style": "fruity" },
+            { "key": "sweet",  "label": "부드럽고 달콤", "desc": "은은한 단맛과 둥근 질감",   "style": "sweet" },
+            { "key": "rich",   "label": "진하고 감칠맛", "desc": "쌀의 감칠맛과 묵직한 바디", "style": "rich" }
+          ]
+        },
+        {
+          "key": "point", "title": "선물에서 중요한 점은요?", "summary": true,
+          "options": [
+            { "key": "limited", "label": "한정 · 계절 사케", "desc": "지금만 만날 수 있는 한 병", "tags": ["한정|계절 한정"] },
+            { "key": "box",     "label": "기프트박스 포장",  "desc": "상자에 담긴 상품만",        "giftBox": true },
+            { "key": "any",     "label": "상관없어요",       "desc": "맛과 예산이 중요해요" }
+          ]
+        }
+      ]
+    }
+  ]
+}

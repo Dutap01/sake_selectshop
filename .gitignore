@@ -1,0 +1,28 @@
+# backend
+backend/target/
+backend/data/
+*.class
+*.jar
+!**/.mvn/wrapper/*.jar
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+backend/src/main/resources/static/
+
+# env / ide
+.env
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+
+# 참고용 디자인 키트 (커밋하지 않음)
+sake_select_kit/
+# 디자인 · 화면 원본 참고 파일 (.dc.html, 커밋하지 않음)
+frontend/assets/reference/
+
+# 로컬 전용 (올리지 않음)
+CLAUDE.md
+frontend/.vercel/

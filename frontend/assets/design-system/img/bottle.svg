@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 520" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2a2110"/>
+      <stop offset="0.35" stop-color="#4a3a17"/>
+      <stop offset="0.55" stop-color="#3a2d10"/>
+      <stop offset="1" stop-color="#1a1405"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="98" y="8" width="44" height="40" rx="6" fill="#C9B38A"/>
+  <path d="M100 46h40v58c0 14 52 40 52 102v276a30 30 0 0 1-30 30H78a30 30 0 0 1-30-30V206c0-62 52-88 52-102z" fill="url(#glass)"/>
+  <path d="M112 60h8v52c-6 16-38 40-44 86h-8c4-50 40-72 44-90z" fill="url(#shine)"/>
+  <rect x="68" y="250" width="104" height="170" rx="4" fill="#F3EEE6"/>
+  <rect x="76" y="258" width="88" height="154" rx="2" stroke="#C9B38A" stroke-width="1.5"/>
+  <path d="M120 284v100" stroke="#231B07" stroke-width="10" stroke-linecap="round"/>
+  <path d="M104 300h32M106 336h28" stroke="#231B07" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="396" r="7" fill="#B0453A"/>
+</svg>

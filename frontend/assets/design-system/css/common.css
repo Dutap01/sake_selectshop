@@ -1,0 +1,210 @@
+/* ==========================================================================
+   common.css — 바탕 : 글꼴 · 디자인 토큰 · 초기화 · 글자 · 아이콘 · 공용 유틸 · 움직임
+   불러오는 순서 : common.css → main.css(화면 컴포넌트) → style.css(문서 화면)
+   - 앱(React) · 화면명세서 · 스타일가이드가 모두 이 파일로 시작한다 (React 는 같은 값을 index.css @theme 로)
+   - 토큰 이름 : --sk-{역할} (sk = sake select). 색을 바꿀 때는 이 파일의 토큰만 고친다
+   - 단위 : 뿌리 62.5% → 1rem = 10px · 크기 · 간격 · 글자 · 모서리 · 그림자 = rem · 폭 · 비율 = % · 기준점 = em
+       (56.25em = 900px iPad 세로 · 37.5em = 600px 휴대폰)
+   - 디자인 : Burnt Umber Noir 갈색 + 골드 · 명조 제목 — 고객 / 관리자(.sk-admin 안 토큰 덮어씀)
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;400;500&display=swap");
+/* fonts/ 에 woff2 를 두면 @font-face 로 바꾼다 (매장 네트워크가 느릴 때) */
+
+/* ───────── 1. 토큰 ───────── */
+:root {
+  /* 색 — 바탕 · 면 (고객 · 어두운 바탕) */
+  --sk-bg: #231B07;                      /* Burnt Umber Noir */
+  --sk-bg-2: #2B210A;                    /* 살짝 밝은 면 */
+  --sk-page-grad: linear-gradient(160deg, #45350E 0%, #30250A 35%, #231B07 62%, #141004 100%);   /* 같은 색상 계열만 */
+  --sk-panel-grad: linear-gradient(160deg, #3A2D10 0%, #231B07 55%, #2B210A 100%);              /* 조건 검색 창 */
+  --sk-hover: #4A3A17;                   /* 사케 찾기 카드 hover */
+  --sk-line: #4A3D22;
+  --sk-line-2: #5A4C2E;
+  --sk-photo: #F3EEE6;                   /* 사진 칸 — 설정 #FFFFFF · #F3EEE6 · #D9C7AE · #8A6A4A */
+  /* 색 — 글자 */
+  --sk-ink: #ECECEC;
+  --sk-ink-2: #A6A6A6;
+  --sk-ink-3: #7D7462;
+  /* 색 — 포인트 */
+  --sk-gold: #C9B38A;                    /* 선택된 모든 것 · 가격 · 주요 버튼 테두리 */
+  --sk-gold-ink: #8A6A2E;                /* 밝은 바탕 위 골드 글자 (문서 · 관리자) */
+  --sk-gold-soft: rgb(201 179 138 / .14);
+  --sk-soldout: #B0453A;                 /* SOLD OUT · 경고 */
+  --sk-warn: #B0453A;
+  --sk-warn-soft: #FBE9E6;
+  --sk-dim-bg: rgb(0 0 0 / .35);
+
+  /* 글꼴 */
+  --sk-font: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  --sk-font-serif: "Noto Serif KR", "Apple SD Myeongjo", serif;
+  --sk-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  /* 글자 크기 */
+  --sk-fs-hero: 5.6rem;     /* 첫 화면 제목 — 실제는 clamp(3.4rem, 4.4vw, 5.6rem) */
+  --sk-fs-h1: 4rem;         /* 상세 상품명 · 설문 질문 */
+  --sk-fs-h2: 2.8rem;       /* 구역 제목 */
+  --sk-fs-h3: 1.8rem;
+  --sk-fs-lg: 1.6rem;
+  --sk-fs-md: 1.5rem;       /* 버튼 · 카드 이름 */
+  --sk-fs-base: 1.4rem;
+  --sk-fs-sm: 1.3rem;
+  --sk-fs-xs: 1.2rem;
+  --sk-fs-2xs: 1.1rem;      /* 라벨 · 배지 */
+
+  /* 간격 (4 단위) */
+  --sk-sp-1: 0.4rem; --sk-sp-2: 0.8rem; --sk-sp-3: 1.2rem; --sk-sp-4: 1.6rem; --sk-sp-5: 2rem;
+  --sk-sp-6: 2.4rem; --sk-sp-8: 3.2rem; --sk-sp-10: 4rem; --sk-sp-14: 5.6rem;
+
+  /* 모양 — 고객은 각진 선 · 관리자는 둥근 카드 */
+  --sk-r-card: 0;           /* 고객 카드 · 사진 칸 (가는 선으로 나눔) */
+  --sk-r-ad: 2rem;          /* 관리자 카드 */
+  --sk-r-input: 0.8rem;
+  --sk-r-sm: 0.6rem;
+  --sk-r-pill: 99.9rem;
+
+  /* 틀 */
+  --sk-wrap: 118rem;        /* 내용 최대 폭 */
+  --sk-gutter: clamp(2rem, 4vw, 3.2rem);
+  --sk-gutter-m: 1.6rem;    /* 폰 좌우 여백 */
+  --sk-head-h: 7.2rem;      /* 상단 바 */
+  --sk-cols: 12; --sk-col-gap: 2rem; --sk-row-gap: 3.2rem;
+
+  /* 쌓임 순서 — 숫자를 직접 쓰지 말고 이 토큰만 */
+  --sk-z-base: 1; --sk-z-sticky: 10; --sk-z-dropdown: 20; --sk-z-dim: 30; --sk-z-drawer: 40;
+  --sk-z-modal: 50; --sk-z-toast: 60; --sk-z-tooltip: 70; --sk-z-loading: 80;
+
+  /* 높이감 (그림자) */
+  --sk-elev-0: none;
+  --sk-elev-1: 0 0.2rem 0.8rem rgb(35 27 7 / .08);
+  --sk-elev-2: 0 1rem 3rem rgb(35 27 7 / .18);
+  --sk-elev-3: 0 2.4rem 6rem rgb(0 0 0 / .55);   /* 조건 검색 창 */
+  --sk-elev-4: 0 3rem 6rem rgb(0 0 0 / .6);
+
+  /* 손가락 · 초점 */
+  --sk-touch: 4.4rem;
+  --sk-focus-w: 0.2rem; --sk-focus-gap: 0.2rem; --sk-focus-color: var(--sk-gold);
+
+  /* 움직임 */
+  --sk-dur-instant: .1s; --sk-dur-fast: .15s; --sk-dur-base: .25s; --sk-dur-slow: .4s; --sk-dur-slower: .6s;
+  --sk-ease-standard: cubic-bezier(.2, 0, 0, 1);
+  --sk-ease-emphasized: cubic-bezier(.2, .8, .2, 1);
+  --sk-ease-exit: cubic-bezier(.4, 0, 1, 1);
+  --sk-ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --sk-move-xs: 0.4rem; --sk-move-sm: 0.8rem; --sk-move-md: 1.6rem; --sk-move-lg: 3.2rem;
+  --sk-scale-press: .97; --sk-scale-pop: .94; --sk-scale-zoom: 1.04;
+}
+/* 배경 비교 시안 — <html data-sk-bg="59|89"> */
+[data-sk-bg="59"] { --sk-bg: #59402B; --sk-page-grad: linear-gradient(160deg, #7A5A3D 0%, #644830 35%, #59402B 62%, #3E2C1D 100%); }
+[data-sk-bg="89"] { --sk-bg: #89613A; --sk-page-grad: linear-gradient(160deg, #A97F52 0%, #94693F 35%, #89613A 62%, #654628 100%); }
+/* 관리자 — 밝은 바탕 · 고딕 제목 · 둥근 흰 카드 */
+.sk-admin, .sk-admin-page {
+  --sk-ad-grad: linear-gradient(155deg, #FCF9F3 0%, #F3EDE2 50%, #E9DFCC 100%);
+  --sk-ad-side: linear-gradient(180deg, #3A2D10 0%, #231B07 42%, #160F03 100%);
+  --sk-ad-card: rgb(255 255 255 / .82);
+  --sk-ink: #1C1B19; --sk-ink-2: #5C574F; --sk-ink-3: #8A857C; --sk-line: #E6DFD2; --sk-line-2: #DDD7CC;
+  --sk-focus-color: var(--sk-gold-ink);
+  color: var(--sk-ink); background: var(--sk-ad-grad);
+  .sk-h1, .sk-h2 { font-family: var(--sk-font); font-weight: 500; }
+}
+@media (max-width: 56.25em) { :root { --sk-cols: 8; --sk-col-gap: 1.4rem; --sk-row-gap: 2.6rem; } }
+@media (max-width: 37.5em) { :root { --sk-cols: 4; --sk-col-gap: 1rem; --sk-row-gap: 2.4rem; } }
+
+/* ───────── 2. 초기화 ───────── */
+html { font-size: 62.5%; -webkit-text-size-adjust: 100%; background: var(--sk-bg); }   /* body 가 짧아도 그라데이션이 반복돼 보이지 않게 */
+html:has(> body.sk-admin-page) { background: #E9DFCC; }
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--sk-font);
+  font-size: var(--sk-fs-base);
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--sk-ink);
+  background: var(--sk-page-grad);
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, h4, h5, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+img, svg, video { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { border: 0; background: none; padding: 0; cursor: pointer; }
+table { border-collapse: collapse; width: 100%; }
+/* 초점 고리 — 키보드로 움직일 때만 (마우스 클릭엔 안 보임). 골드 2px + 틈 2px */
+:focus-visible { outline: var(--sk-focus-w) solid var(--sk-focus-color); outline-offset: var(--sk-focus-gap); }
+:focus:not(:focus-visible) { outline: 0; }
+
+/* ───────── 3. 글자 ───────── */
+/* 고객 제목은 명조 가늘게 · 관리자 제목은 고딕 (.sk-admin 안에서 font-family 덮어씀) */
+.sk-h-hero { font-family: var(--sk-font-serif); font-size: var(--sk-fs-hero); font-weight: 300; line-height: 1.25; letter-spacing: -0.02em; }
+.sk-h1 { font-family: var(--sk-font-serif); font-size: var(--sk-fs-h1); font-weight: 300; line-height: 1.3; }
+.sk-h2 { font-family: var(--sk-font-serif); font-size: var(--sk-fs-h2); font-weight: 300; line-height: 1.35; }
+.sk-h3 { font-size: var(--sk-fs-h3); font-weight: 500; line-height: 1.4; }
+.sk-t-lg { font-size: var(--sk-fs-lg); }
+.sk-t-sm { font-size: var(--sk-fs-sm); }
+.sk-t-xs { font-size: var(--sk-fs-xs); }
+.sk-t-2 { color: var(--sk-ink-2); }
+.sk-t-3 { color: var(--sk-ink-3); }
+.sk-t-gold { color: var(--sk-gold); }
+.sk-t-serif { font-family: var(--sk-font-serif); font-weight: 300; }
+.sk-t-label { font-size: var(--sk-fs-2xs); letter-spacing: .24em; color: var(--sk-gold); text-transform: uppercase; }
+.sk-t-soldout { color: var(--sk-soldout); }
+.sk-t-num { font-variant-numeric: tabular-nums; }
+.sk-t-strike { text-decoration: line-through; }
+
+/* ───────── 4. 아이콘 (SVG 스프라이트 — js/icons.js) ─────────
+   <svg class="sk-ic"><use href="#i-search"/></svg>  · 크기 = 글자 크기 기준(em)  */
+.sk-ic {
+  width: 2.2rem; height: 2.2rem; flex: none;
+  fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  &.sk-ic--sm { width: 1.8rem; height: 1.8rem; }
+  &.sk-ic--xs { width: 1.4rem; height: 1.4rem; }
+  &.sk-ic--lg { width: 2.6rem; height: 2.6rem; }
+  &.sk-ic--fill { fill: currentColor; stroke: none; }
+}
+
+/* ───────── 5. 공용 유틸 (조금만) ───────── */
+.sk-wrap { width: 100%; max-width: calc(var(--sk-wrap) + var(--sk-gutter) * 2); margin: 0 auto; padding: 0 var(--sk-gutter); }
+.sk-hide { display: none !important; }
+.sk-sr { position: absolute; width: 0.1rem; height: 0.1rem; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 37.5em) { .sk-wrap { padding: 0 var(--sk-gutter-m); } }
+
+/* 12칸 그리드 — iPad · PC 12 · 세로 8 · 폰 4 칸 (칸 수 · 사이는 토큰이 기준점마다 바꿈)
+   <div class="sk-row-grid"><div class="sk-span-6">…</div><div class="sk-span-6">…</div></div> */
+.sk-row-grid { display: grid; grid-template-columns: repeat(var(--sk-cols), minmax(0, 1fr)); gap: var(--sk-row-gap) var(--sk-col-gap); }
+.sk-span-3 { grid-column: span 3; }
+.sk-span-4 { grid-column: span 4; }
+.sk-span-6 { grid-column: span 6; }
+.sk-span-8 { grid-column: span 8; }
+.sk-span-12, .sk-span-all { grid-column: 1 / -1; }
+@media (max-width: 56.25em) { .sk-span-3 { grid-column: span 4; } .sk-span-6, .sk-span-8 { grid-column: 1 / -1; } }   /* 태블릿 8칸: 4개 → 2개씩 · 반반 → 한 줄 */
+@media (max-width: 37.5em) { .sk-span-3 { grid-column: span 2; } .sk-span-4 { grid-column: 1 / -1; } }               /* 폰 4칸: 4개 → 2개씩 */
+
+/* ───────── 6. 움직임 — 공용 키프레임 · 나타남 · 줄임 설정 ───────── */
+@keyframes sk-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sk-fade-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes sk-pop-in { from { opacity: 0; transform: scale(var(--sk-scale-pop)); } to { opacity: 1; transform: none; } }
+@keyframes sk-rise-in { from { opacity: 0; transform: translateY(var(--sk-move-md)); } to { opacity: 1; transform: none; } }
+@keyframes sk-drop-in { from { opacity: 0; transform: translateY(calc(var(--sk-move-xs) * -1)); } to { opacity: 1; transform: none; } }
+@keyframes sk-sheet-in { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes sk-heart-pop { 0% { transform: scale(1); } 30% { transform: scale(.8); } 60% { transform: scale(1.3); } 100% { transform: scale(1); } }
+@keyframes sk-bump { 0% { transform: scale(1); } 40% { transform: scale(1.45); } 100% { transform: scale(1); } }
+@keyframes sk-shimmer { from { background-position: 150% 0; } to { background-position: -50% 0; } }
+@keyframes sk-spin { to { transform: rotate(360deg); } }
+@keyframes sk-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes sk-shake { 0%, 100% { transform: none; } 20%, 60% { transform: translateX(-0.4rem); } 40%, 80% { transform: translateX(0.4rem); } }
+
+/* 구역 나타남 — 스크롤로 화면에 들어오면 sk.js 가 is-in 을 붙인다 (js 없으면 그냥 보임) */
+.sk-js [data-sk-reveal] { opacity: 0; transform: translateY(var(--sk-move-md)); transition: opacity var(--sk-dur-slow) var(--sk-ease-standard), transform var(--sk-dur-slow) var(--sk-ease-emphasized); }
+.sk-js [data-sk-reveal].is-in { opacity: 1; transform: none; }
+
+/* 움직임 줄이기 — OS 설정(동작 줄이기)을 켠 사람에겐 움직임을 빼고 바로 바뀌게.
+   흐림 · 색 바뀜은 남기고, 이동 · 확대 · 자동 넘김 · 반짝임은 끈다 */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .sk-js [data-sk-reveal] { opacity: 1; transform: none; }
+}
+/* 가이드 · QA 에서 줄임 설정 흉내 : <html class="sk-reduce"> */
+.sk-reduce *, .sk-reduce *::before, .sk-reduce *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

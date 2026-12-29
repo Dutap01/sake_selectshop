@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>사케 셀렉트 화면명세서</title>
+  <!-- 디자인 시스템 : common(토큰 · 바탕) → main(화면 부품) → style(문서 화면 · 캔버스 cv-) -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="gd cv">
+  <script src="js/icons.js"></script>
+  <header class="cv-top">
+    <a class="cv-top__logo" href="#/guide">SAKE SELECT <em>화면명세서</em></a>
+    <i class="cv-sep"></i>
+    <div class="cv-mode" role="group" aria-label="도구">
+      <button type="button" data-mode="use" aria-pressed="true" title="화면을 눌러 조작 (V)">화면 조작 <kbd>V</kbd></button>
+      <button type="button" data-mode="hand" aria-pressed="false" title="화면 위에서도 끌어 이동 (H · 스페이스)">손 <kbd>H</kbd></button>
+    </div>
+    <div class="cv-zoom" role="group" aria-label="확대">
+      <button type="button" data-zoom="out" aria-label="축소">−</button>
+      <span class="cv-zoom__val">30%</span>
+      <button type="button" data-zoom="in" aria-label="확대">+</button>
+      <button type="button" data-zoom="100" class="cv-hide-sm">100%</button>
+      <button type="button" data-zoom="fit">전체 보기</button>
+    </div>
+    <select class="cv-jump" aria-label="화면으로 이동"></select>
+    <i class="cv-sp"></i>
+    <span class="cv-status cv-hide-sm"><i></i>서버 확인 중…</span>
+    <button type="button" class="gd-top__link cv-reload-admin cv-hide-sm" title="A-001 에서 로그인한 뒤 누르세요">관리자 화면 새로고침</button>
+    <a class="gd-top__link" href="명세서.html">명세서 (문서)</a>
+    <a class="gd-top__link" href="디자인가이드.html">디자인가이드</a>
+  </header>
+  <div class="cv-viewport">
+    <div class="cv-board"></div>
+  </div>
+  <p class="cv-help cv-hide-sm">빈 곳 끌기 · 휠 = 이동 · <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + 휠 = 확대 · <kbd>스페이스</kbd> 누른 채 끌기 = 화면 위에서도 이동 · <kbd>1</kbd> 전체 · <kbd>0</kbd> 100%</p>
+  <!-- 동작 : 부품(sk.js) → 화면 조각(parts.js) → 명세 내용(spec.js) → 캔버스(canvas.js) -->
+  <script src="js/sk.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/spec.js"></script>
+  <script src="js/canvas.js"></script>
+</body>
+</html>
